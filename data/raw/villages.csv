@@ -1,0 +1,1015 @@
+osm_id,nom,nom_fr,nom_ar,type,statut,lon,lat,commune,source_verification,nom_repete,wikidata
+relation/2533874,Amtar امتار,Amtar,امتار,village,confirmé OSM,-4.7662572,35.1848803,,,oui,Q4748877
+relation/2563401,Talambote تلمبوط,Talambote,تلمبوط,village,confirmé OSM,-5.1603423,35.1678863,,,oui,Q12202006
+relation/2563411,Bni Ahmed Charqia بني أحمد الشرقية,Bni Ahmed Charqia,بني أحمد الشرقية,village,confirmé OSM,-5.0707484,34.8403464,,,oui,Q4930987
+relation/3587342,Bni Ahmed Gharbia بني أحمد الغربية,Bni Ahmed Gharbia,بني أحمد الغربية,village,confirmé OSM,-5.137235,34.8159482,,,oui,Q4930988
+node/480939145,Cherafate الشرافات,Cherafate,الشرافات,village,confirmé OSM,-5.1076907,35.0665124,,,,
+way/743816727,Takamout,,,village,confirmé OSM,-4.5981941,35.1852779,,,,
+node/1016164256,Souk al Had,Souk al Had,,village,confirmé OSM,-5.4051123,35.029279,,,,Q6472089
+node/1016164286,Zitounich زيطانيش,Zitounich,زيطانيش,douar / hameau,confirmé OSM,-5.3504612,35.0503743,,,,Q28884346
+node/1091797980,Derdara الدردارة,Dardara,الدردارة,village,confirmé OSM,-5.2871588,35.110272,,,,Q5261728
+node/1578266902,Khamis M'Diq,Khamis M'Diq,,douar / hameau,confirmé OSM,-5.0370257,35.0653297,,,,
+node/1578311366,Bab Taza ⴱⴰⴱ ⵜⴰⵣⴰ باب تازة,Bab Taza,باب تازة,village,confirmé OSM,-5.197079,35.061606,,,,Q920156
+node/1578324355,Stehat اسطيحة,Stehat,اسطيحة,village,confirmé OSM,-4.956989,35.345994,,,,Q12183037
+node/1686960407,Afeska افاسكا,Afeska,افاسكا,douar / hameau,confirmé OSM,-5.1818316,35.170715,,,,
+node/1686960460,Azilane أزيلان,Azilane,أزيلان,village,confirmé OSM,-5.1988477,35.1757867,,,,Q28884557
+node/1686960525,Amazzar امازار,Amazzar,امازار,douar / hameau,confirmé OSM,-5.1691998,35.1853788,,,,
+node/1686961206,Ouslaf وسلاف,Ouslaf,وسلاف,douar / hameau,confirmé OSM,-5.183587,35.2391863,,,,Q28884549
+node/1844685946,Amtar امتار,Amtar,امتار,village,confirmé OSM,-4.7943096,35.2415471,,,oui,Q4748877
+node/1844685947,Targha ترغة,Targha,ترغة,village,confirmé OSM,-5.0120943,35.3941515,,,,Q28884608
+node/1969749189,Bni Bouzra بني بوزرة,Bni Bouzra,بني بوزرة,village,confirmé OSM,-4.947658,35.325853,,,,Q4930997
+node/1987180099,Bni Mansour بني منصور,Bni Mansour,بني منصور,village,confirmé OSM,-4.9127137,35.1586009,,,,Q4931006
+node/1987180113,Bni Selmane بني سلمان,Bni Selmane,بني سلمان,village,confirmé OSM,-4.9688019,35.113643,,,,Q12199513
+node/1987275957,Tamorot تمروت,Tamorot,تمروت,village,confirmé OSM,-4.779141,34.937876,,,,Q7681643
+node/1987275960,Oued Malha واد ملحة,Oued Malha,واد ملحة,village,confirmé OSM,-5.044765,34.923362,,,,Q7110282
+node/1987275962,Bni Smih بني سميح,Bni Smih,بني سميح,village,confirmé OSM,-4.7073276,35.1381479,,,,Q4931014
+node/1987275969,Ouaouzgane ووزڭان,Ouaouzgane,ووزڭان,village,confirmé OSM,-4.518036,35.019484,,,,Q17013173
+node/1987285588,Bni Darkoul بني دركول,Bni Darkoul,بني دركول,village,confirmé OSM,-5.066436,35.056883,,,,Q4930998
+node/1993179329,Bni Ahmed Charqia بني أحمد الشرقية,Bni Ahmed Charqia,بني أحمد الشرقية,village,confirmé OSM,-5.0758029,34.8487689,,,oui,Q4930987
+node/2003825783,Fifi فيفي,Fifi,فيفي,village,confirmé OSM,-5.2421909,34.9466994,,,,Q5447396
+node/2003825784,Beni Salah بني صالح,Beni Salah,بني صالح,village,confirmé OSM,-5.043536,34.996179,,,,Q4931011
+node/2003825785,Bni Rzine بني رزين,Bni Rzine,بني رزين,village,confirmé OSM,-4.726992,35.010837,,,,Q4931010
+node/2003825786,Younane إيونّان,Younane,إيونان,village,confirmé OSM,-4.8125225,35.0298158,,,,Q6064171
+node/2003825787,Tassift ⵜⴰⵙⵉⴼⵜ تاسيفت,Tassift,تاسيفت,village,confirmé OSM,-5.1196247,35.403703,,,,Q7687645
+node/2003825788,Talambote تلمبوط,Talambote,تلمبوط,village,confirmé OSM,-5.182024,35.250661,,,oui,Q12202006
+node/2003825789,Tanaqoub تانقوب,Tanaqoub,تانقوب,village,confirmé OSM,-5.458913,35.103895,,,,Q7682311
+node/2320160822,Hmida أحميدة,Hmida,أحميدة,douar / hameau,confirmé OSM,-5.2737859,34.9717572,,,,Q28884314
+node/2320160825,Taoudiène توديين,Taoudiène,توديين,douar / hameau,confirmé OSM,-5.272713,34.9681174,,,,Q28884313
+node/2435070898,Aïn Tissimlane تلاسمطان,Aïn Tissimlane,تلاسمطان,douar / hameau,confirmé OSM,-5.2352308,35.1827795,,,,Q3364481
+node/2649782861,Doukkala دكالة,Doukkala,دكالة,village,confirmé OSM,-5.1547878,34.8952161,,,,Q28884236
+node/2727594489,Beni Mizar بني ميزار,Beni Mizar,بني ميزار,douar / hameau,confirmé OSM,-5.1442828,34.8196264,,,,Q28883939
+node/2727595499,Dar Ghaba دار لغابة,Dar Ghaba,دار لغابة,douar / hameau,confirmé OSM,-5.0982363,34.8299833,,,,Q28883937
+node/2727595601,Bni Ahmed Gharbia بني أحمد الغربية,Bni Ahmed Gharbia,بني أحمد الغربية,village,confirmé OSM,-5.1095066,34.8160628,,,oui,Q4930988
+node/2727619330,Mançoura المنصورة,Mançoura,المنصورة,village,confirmé OSM,-4.9655415,34.8359972,,,,Q6751865
+node/3393600987,El Jebha لجبهة,El Jebha,لجبهة,village,confirmé OSM,-4.666514,35.205755,,,,Q1324274
+node/3805599766,Amharchine,Amharchine,,douar / hameau,confirmé OSM,-5.2785237,35.2074092,,,,
+node/3805599767,Assoul اسّول,Assoul,اسّول,douar / hameau,confirmé OSM,-4.9933311,35.2995848,,,,Q28884516
+node/3805599774,Boulla بولا,Boulla,بولا,douar / hameau,confirmé OSM,-4.9919404,35.3104782,,,,Q28884515
+node/3805599775,Dar Akoubaa دار أكوبة,Dar Akoubaa,دار أكوبة,douar / hameau,confirmé OSM,-5.3224848,35.2293902,,,,
+node/3805599787,Souk el Had,Souk el Had,,douar / hameau,confirmé OSM,-5.0008989,35.259563,,,,
+node/3805599794,Tiferouane تيفراون,Tiferouane,تيفراون,douar / hameau,confirmé OSM,-5.0135735,35.3166062,,,,Q28884518
+node/3806719828,Aghermane إغرمان,Aghermane,إغرمان,douar / hameau,confirmé OSM,-5.2163767,35.2344476,,,,Q28884551
+node/3806808745,El Kelaa القلعة,El Kelaa,القلعة,douar / hameau,confirmé OSM,-5.2509391,35.2102654,,,oui,Q28900698
+node/3807132359,Majjo ماكو,Majjo,ماكو,douar / hameau,confirmé OSM,-5.1855915,35.1087363,,,,Q28884196
+node/3807148015,El Manteyib,El Manteyib,,douar / hameau,confirmé OSM,-5.1881037,35.0804423,,,,
+node/3807271517,El Maouzil,El Maouzil,,douar / hameau,confirmé OSM,-5.1833879,35.0695597,,,,
+node/3808726447,Taourarte تاورات,Taourarte,تاورات,douar / hameau,confirmé OSM,-5.1252086,35.2071804,,,oui,Q28884579
+node/3808752405,Agla أكلا,Agla,أكلا,douar / hameau,confirmé OSM,-5.1275583,35.1980897,,,,
+node/3808765594,Abou Bnar بوبنار,Boubnar,بوبنار,douar / hameau,confirmé OSM,-5.1311536,35.1841484,,,,Q28884553
+node/3808803770,Izrafène,Izrafène,,douar / hameau,confirmé OSM,-5.1516717,35.2036966,,,,
+node/3808871284,Imourassine إيموراسن,Imourassine,إيموراسن,douar / hameau,confirmé OSM,-5.1108487,35.2115847,,,,Q28884578
+node/3813943210,El Kelaa القلعة,El Kelaa,القلعة,douar / hameau,confirmé OSM,-5.015545,35.2463781,,,oui,Q28884542
+node/3815372788,Tamrabète تمرابط,Tamrabète,تمرابط,douar / hameau,confirmé OSM,-5.1880829,35.3014186,,,,Q28884564
+node/3815382768,Beni Maala بني امعلا,Beni Maala,بني امعلا,douar / hameau,confirmé OSM,-5.1507492,35.3093679,,,,Q28884584
+node/3968660287,Beni M'Hamed بني محمد,Beni M'Hamed,بني محمد,douar / hameau,confirmé OSM,-5.1258038,35.163233,,,,
+node/3968677828,Taria,Taria,,douar / hameau,confirmé OSM,-5.1636272,35.1690631,,,,
+node/3969025457,Mechkralla مشكرالة,Mechkralla,مشكرالة,douar / hameau,confirmé OSM,-5.2317395,35.1344072,,,,Q28884193
+node/3969025458,Tissouka تسوكة,Tissouka,تسوكة,douar / hameau,confirmé OSM,-5.2085967,35.1342258,,,,Q28903890
+node/4002408895,Ametrasse أمطراس,Ametrasse,أمطراس,douar / hameau,confirmé OSM,-5.0935188,35.0914181,,,,Q28893620
+node/4002408896,Taghlite,Taghlite,,douar / hameau,confirmé OSM,-5.1115648,35.0938327,,,,
+node/4002718681,Achetta أشتة,Achetta,أشتة,douar / hameau,confirmé OSM,-5.0483333,35.0861111,,,,Q28884457
+node/4002718682,Adeldal أدلدال,Adeldal,أدلدال,douar / hameau,confirmé OSM,-5.0773313,35.1418276,,,,Q28884555
+node/4002718683,Beni Ftouh بني افتوح,Beni Ftouh,بني افتوح,douar / hameau,confirmé OSM,-5.0464064,35.0949205,,,,Q28884456
+node/4002758335,Tiouertiouane تورطيين,Tiouertiouane,تورطيين,douar / hameau,confirmé OSM,-5.0714341,35.10384,,,,Q28884459
+node/4002893747,Taria ès Soufla تارية السفلى,Taria es Soufla,تارية السفلى,douar / hameau,confirmé OSM,-4.9930556,35.1191667,,,,Q28884477
+node/4002897738,Taria el Aoulia تارية العليا,Taria el Aoulia,تارية العليا,douar / hameau,confirmé OSM,-5.0072222,35.1222222,,,,Q28884479
+node/4002919330,Igouraïne إجوراين,Igouraïne,إجوراين,douar / hameau,confirmé OSM,-4.9845526,35.1277472,,,,Q28884476
+node/4002952218,Talaateya تلاعطية,Talaateya,تلاعطية,douar / hameau,confirmé OSM,-4.9906194,35.1531816,,,,Q28884481
+node/4003025717,Beni Bouhlou بني بوحلو,Beni Bouhlou,بني بوحلو,douar / hameau,confirmé OSM,-5.0580405,35.1000041,,,,Q28902144
+node/4004256813,Bou Ahmed بو أحمد,Bou Ahmed,بو أحمد,village,confirmé OSM,-4.9673316,35.314076,,,,Q28884385
+node/4004268866,Bou Ouentère,Bou Ouentère,,douar / hameau,confirmé OSM,-4.9721471,35.3290838,,,,
+node/4004268867,Tazemmourte تزمورت,Tazemmourte,تزمورت,douar / hameau,confirmé OSM,-4.9689209,35.3337375,,,,Q28884514
+node/4004301619,Assaadète سعادة,Assaadète,سعادة,douar / hameau,confirmé OSM,-5.0033729,35.3504769,,,,Q28884513
+node/4004597598,Bouyaala بويعلى,Bouyaala,بويعلى,douar / hameau,confirmé OSM,-5.0264032,35.3055111,,,,Q28884517
+node/4004633499,Azaghar el Foki أزغار الفوقي,Azaghar el Foki,أزغار الفوقي,douar / hameau,confirmé OSM,-5.0250526,35.3210426,,,,Q28884520
+node/4004633500,Azaghar ès Sefli أزغار السفلى,Azaghar es Sefli,أزغار السفلى,douar / hameau,confirmé OSM,-5.0235209,35.3244658,,,,Q28884519
+node/4004646564,Aarefète اعريفت,Aarefète,اعريفت,douar / hameau,confirmé OSM,-5.0357362,35.3381258,,,,Q28884598
+node/4004751489,Tamadite تامضيت,Tamadite,تامضيت,douar / hameau,confirmé OSM,-5.043248,35.3458645,,,,Q28884599
+node/4004761827,Taghellanou تيغلان,Taghellanou,تيغلان,douar / hameau,confirmé OSM,-5.0515116,35.3480686,,,,Q28884601
+node/4006120072,Bouroumane بورمان,Bouroumane,بورمان,douar / hameau,confirmé OSM,-5.0627383,35.353538,,,,Q28884587
+node/4006150489,El Bour البور,El Bour,البور,douar / hameau,confirmé OSM,-5.0661111,35.3305556,,,,Q28884594
+node/4006150490,Tazkoute تازكوت,Tazkoute,تازكوت,douar / hameau,confirmé OSM,-5.0730556,35.3213889,,,,Q28884595
+node/4006223385,Aguemlouk أكرملوك,Aguemlouk,أكرملوك,douar / hameau,confirmé OSM,-5.0489518,35.3181178,,,,Q28884604
+node/4006224987,Ibouzerhounène إبوزرهونن,Ibouzerhounène,إبوزرهونن,douar / hameau,confirmé OSM,-5.0435244,35.3276955,,,,Q28884603
+node/4006244969,Ikninène أقنينن,Ikninène,أقنينن,douar / hameau,confirmé OSM,-5.0524369,35.3267912,,,,Q28884602
+node/4006356184,Boured بورد,Boured,بورد,douar / hameau,confirmé OSM,-5.0162144,35.2732315,,,,Q28884535
+node/4007095801,Kelmète كلمات,Kelmète,كلمات,douar / hameau,confirmé OSM,-5.0252778,35.2927778,,,,Q28884522
+node/4007095802,Zaouia الزاوية,Zaouia,الزاوية,douar / hameau,confirmé OSM,-5.0186373,35.2883788,,,oui,Q35172995
+node/4007208132,Ijafène إجفان,Ijafène,إجفان,douar / hameau,confirmé OSM,-5.0294924,35.2939094,,,,Q28884523
+node/4007208133,Zaouia Bouroumane زاوية بورمان,Zaouia Bouroumane,زاوية بورمان,douar / hameau,confirmé OSM,-5.0707678,35.3514701,,,,Q28884588
+node/4007253671,Tagounza تكنزة,Tagounza,تكنزة,douar / hameau,confirmé OSM,-5.0308333,35.2813889,,,,Q35177906
+node/4007777107,El Khokh الخوخ,El Khokh,الخوخ,douar / hameau,confirmé OSM,-5.0501489,35.2886539,,,,Q28884531
+node/4007904925,Beni Aïdoune بني عيدون,Beni Aïdoune,بني عيدون,douar / hameau,confirmé OSM,-5.0491667,35.2713889,,,,Q28884533
+node/4007904926,Icheklaléni إشقلالن,Icheklaléni,إشقلالن,douar / hameau,confirmé OSM,-5.0367676,35.270692,,,,Q28884540
+node/4007904927,Kamil كامل,Kamil,كامل,douar / hameau,confirmé OSM,-5.0416402,35.2677753,,,,Q28884539
+node/4007904928,Merkadou مركادو,Merkadou,مركادو,douar / hameau,confirmé OSM,-5.0397222,35.2766667,,,,Q28884541
+node/4007904929,Tiroukane تروكان,Tiroukane,تروكان,douar / hameau,confirmé OSM,-5.0570647,35.2842941,,,,Q28884532
+node/4007930897,Alalou ألالو,Alalou,ألالو,douar / hameau,confirmé OSM,-5.0718395,35.3128908,,,,Q28884596
+node/4007930898,Issoumar إسومار,Issoumar,إسومار,douar / hameau,confirmé OSM,-5.0686111,35.3025,,,,Q28884527
+node/4008173127,Ablik أبليق,Ablik,أبليق,douar / hameau,confirmé OSM,-5.1066667,35.3255556,,,,Q28884585
+node/4008173128,Iguenane إكنان,Iguenane,إكنان,douar / hameau,confirmé OSM,-5.0847222,35.3311111,,,,Q28884593
+node/4008297308,Taza ou Saïd تازة وسعيد,Taza ou Saïd,تازة وسعيد,douar / hameau,confirmé OSM,-5.102511,35.3129586,,,,Q28884586
+node/4009264924,Akane أكان,Akane,أكان,douar / hameau,confirmé OSM,-5.1471974,35.2694075,,,,Q28884582
+node/4009264925,Akchour أقشور,Akchour,أقشور,village,confirmé OSM,-5.1818629,35.2426399,,,,Q2828961
+node/4009264926,Tajiniarte تاجنيارت,Tajiniarte,تاجنيارت,douar / hameau,confirmé OSM,-5.1878516,35.2886991,,,,Q28884567
+node/4009278446,Tifiraouine تيفروين,Tifiraouine,تيفروين,douar / hameau,confirmé OSM,-5.2061292,35.2931707,,,,Q28884566
+node/4009278447,Timisse تينيس,Timisse,تينيس,douar / hameau,confirmé OSM,-5.1947894,35.2919873,,,,Q28884565
+node/4009480032,Ibroudane (Aasibe Dibrouden),Ibroudane (Aasibe Dibrouden),,douar / hameau,confirmé OSM,-5.1465091,35.3831571,,,,
+node/4009557489,Amaghousse أماغوس,Amaghousse,أماغوس,douar / hameau,confirmé OSM,-5.1318239,35.3553954,,,,Q28884570
+node/4009557490,Mokhtar مختار,Mokhtar,مختار,douar / hameau,confirmé OSM,-5.1097222,35.3766667,,,,Q28884572
+node/4009762312,Yellane إيلان,Yellane,إيلان,douar / hameau,confirmé OSM,-5.0663679,35.3661117,,,,Q28884614
+node/4010230489,Amentak أمنتاك,Amentak,أمنتاك,douar / hameau,confirmé OSM,-5.0353605,35.3527291,,,,Q28884600
+node/4010230490,Aghaïr Asnousse أغيل أسنوس,Aghaïr Asnousse,أغيل أسنوس,douar / hameau,confirmé OSM,-4.9791667,35.32,,,,Q28884511
+node/4010230491,Ifaïlalène إفيلالن,Ifaïlalène,إفيلالن,douar / hameau,confirmé OSM,-5.0688177,35.2936203,,,,Q28884529
+node/4010230493,Tifezouane تيفزوان,Tifezouane,تيفزوان,douar / hameau,confirmé OSM,-5.0637168,35.2910483,,,,Q28884530
+node/4010944314,Tamsasnoute تمساسنوت,Tamsasnoute,تمساسنوت,douar / hameau,confirmé OSM,-5.1594444,35.2947222,,,,Q28884583
+node/4011134381,Ikelouane أكلوان,Ikelouane,أكلوان,douar / hameau,confirmé OSM,-5.1004401,35.3349885,,,,Q28884576
+node/4011218190,Amloul أملول,Amloul,أملول,douar / hameau,confirmé OSM,-5.0838889,35.3558333,,,,Q28884589
+node/4011307389,Aghiame,Aghiame,,douar / hameau,confirmé OSM,-5.1165694,35.3431667,,,,
+node/4011307390,Aata أعطا,Aata,أعطا,douar / hameau,confirmé OSM,-5.1108333,35.3380556,,,,Q28884575
+node/4011307391,Ibatonène اباطونن,Ibatonène,اباطونن,douar / hameau,confirmé OSM,-5.0891454,35.3455762,,,,Q28884590
+node/4011307392,Imdazine إمدازن,Imdazine,إمدازن,douar / hameau,confirmé OSM,-5.1007392,35.347789,,,,Q28884573
+node/4012690212,Amezzar أمزار,Amezzar,أمزار,douar / hameau,confirmé OSM,-5.0292478,35.0983268,,,,Q28884455
+node/4012710907,Idermanate دارمنات,Idermanate,دارمنات,douar / hameau,confirmé OSM,-5.0073222,35.0981471,,,,
+node/4012710908,Kandizite كندوزت,Kandizite,كندوزت,douar / hameau,confirmé OSM,-5.0156949,35.0991987,,,,Q28884465
+node/4012926829,Boudkek بودقيق,Boudkek,بودقيق,douar / hameau,confirmé OSM,-4.9824502,35.232909,,,,Q28884499
+node/4013011692,Amtil أمطيل,Amtil,أمطيل,douar / hameau,confirmé OSM,-5.0011392,35.2166465,,,,Q35174918
+node/4014822971,Akoumi أكومي,Akoumi,أكومي,douar / hameau,confirmé OSM,-5.1739112,35.2454498,,,,Q33831896
+node/4014822972,Azaghar أزغار,Azaghar,أزغار,douar / hameau,confirmé OSM,-5.1337442,35.2407788,,,oui,Q28884581
+node/4014893370,Zaouiet el Habteyine الزاوية,Zaouiet el Habteyine,الزاوية,douar / hameau,confirmé OSM,-5.2019257,35.1111765,,,,Q28884195
+node/4014933824,Amegri أمكري,Amegri,أمكري,douar / hameau,confirmé OSM,-5.2514767,35.1185673,,,oui,Q28884190
+node/4019654187,Azaghar أزغار,Azaghar,أزغار,douar / hameau,confirmé OSM,-5.025,35.2408333,,,oui,Q28884543
+node/4019654188,Ichiritine إشريطن,Ichiritine,إشريطن,douar / hameau,confirmé OSM,-5.0183333,35.2283333,,,,Q28884494
+node/4019656090,Tassiftane تاسيفتان,Tassiftane,تاسيفتان,douar / hameau,confirmé OSM,-5.0213889,35.2430556,,,,Q28884544
+node/4019656091,Tisraye,Tisraye,,douar / hameau,confirmé OSM,-4.9937948,35.2132065,,,,
+node/4019697935,Ighlibchène,Ighlibchène,,douar / hameau,confirmé OSM,-4.9824393,35.1612854,,,,
+node/4019735193,Ichkifine,Ichkifine,,douar / hameau,confirmé OSM,-4.9895926,35.1731805,,,,
+node/4019735194,Zaouia الزاوية,Zaouia,الزاوية,douar / hameau,confirmé OSM,-4.9784624,35.1723309,,,oui,
+node/4019740326,Aachchab زاوية أعشاب,Aachchab,زاوية أعشاب,douar / hameau,confirmé OSM,-4.9595715,35.1800657,,,,Q28884509
+node/4019975355,Tazakht تازغت,Tazakht,تازغت,douar / hameau,confirmé OSM,-4.9672995,35.1410281,,,,Q28884480
+node/4027499005,Ihessanène إحسانن,Ihessanène,إحسانن,douar / hameau,confirmé OSM,-5.0598624,35.3923749,,,,Q28884617
+node/4027585368,Beni Zid بني زيير,Beni Zid,بني زيير,douar / hameau,confirmé OSM,-5.2207987,35.0909997,,,,Q28884197
+node/4027637323,Zerhoun زرهون,Zerhoun,زرهون,douar / hameau,confirmé OSM,-5.1749259,35.0607052,,,,Q28884203
+node/4027664733,Armoutah أرموتة,Armoutah,أرموتة,douar / hameau,confirmé OSM,-5.1141306,35.0618694,,,,Q28884209
+node/4027664734,Bouhalla بوحلة,Bouhalla,بوحلة,douar / hameau,confirmé OSM,-5.138213,35.0679533,,,,Q28884218
+node/4027664735,Ouardan وردان,Ouardan,وردان,douar / hameau,confirmé OSM,-5.0802106,35.0813594,,,,Q28884228
+node/9283044736,Taberranète تابرانت,Taberranète,تابرانت,douar / hameau,confirmé OSM,-5.3708983,35.1530737,,,,
+node/9283044737,Issourrah ايسورّاح,Issourrah,ايسورّاح,douar / hameau,confirmé OSM,-5.3738272,35.147433,,,,Q28884290
+node/9283044738,Taounite تاونيت,Taounite,تاونيت,douar / hameau,confirmé OSM,-5.3703862,35.1416475,,,,
+node/9283044739,Amerhoumen امرحومن,Amerhoumen,امرحومن,douar / hameau,confirmé OSM,-5.3620353,35.1327885,,,,Q28884286
+node/9283044740,Mansoura مدشر,Mansoura,مدشر,douar / hameau,confirmé OSM,-5.3556593,35.1310631,,,,Q28884284
+node/9283044741,Taria تارية,Taria,تارية,douar / hameau,confirmé OSM,-5.35002,35.1385722,,,,Q28884283
+node/9283044742,Aoudal اودال,Aoudal,اودال,douar / hameau,confirmé OSM,-5.3454454,35.1297134,,,,Q28884281
+node/9483887127,Ighran إغران,Ighran,إغران,douar / hameau,confirmé OSM,-4.8112608,34.930718,,,,Q28884169
+node/9551906149,Quaà Asserasse قاع أسراس,Quaà Asserasse,قاع أسراس,village,confirmé OSM,-5.069257,35.413763,,,,Q28907909
+node/9551906150,Gueldet كلدات,Gueldet,كلدات,douar / hameau,confirmé OSM,-4.984418,35.3317484,,,,Q28884512
+node/9551906151,Aghil Azib أغيل عازب,Aghil Azib,أغيل عازب,douar / hameau,confirmé OSM,-4.869607,35.1810526,,,,Q28884437
+node/9551906152,Tajinza تجنزة,Tajinza,تجنزة,douar / hameau,confirmé OSM,-4.8942154,35.1855711,,,,Q28884442
+node/9551906153,Itrouhache إطروهاش,Itrouhache,إطروهاش,douar / hameau,confirmé OSM,-4.8990339,35.1960604,,,,Q28884440
+node/9551906154,Toujkane توجكان,Toujkane,توجكان,douar / hameau,confirmé OSM,-4.8981883,35.2035392,,,,Q28884439
+node/9551906155,Ijadne اجعادن,Ijadne,اجعادن,douar / hameau,confirmé OSM,-4.8813331,35.1917524,,,,
+node/9551906156,Jenane en Nich اجنان النيش,Jenane en Nich,اجنان النيش,douar / hameau,confirmé OSM,-4.8616294,35.2811614,,,,Q28884414
+node/9551906157,Tighessouane تغسوان,Tighessouane,تغسوان,douar / hameau,confirmé OSM,-4.8035176,35.1552604,,,,Q28883881
+node/9551906158,Amzadji امزاجي,Amzadji,امزاجي,douar / hameau,confirmé OSM,-4.7105422,35.1980211,,,,Q28883865
+node/9551906159,Takamout تكموت,Takamout,تكموت,douar / hameau,confirmé OSM,-4.597348,35.1868619,,,,Q28884066
+node/9551906160,Ikherifène ايخريفان,Ikherifène,ايخريفان,douar / hameau,confirmé OSM,-4.5901814,35.106839,,,,Q28884099
+node/9551906161,Bouharma بوحرمة,Bouharma,بوحرمة,douar / hameau,confirmé OSM,-4.5452715,34.9885186,,,,Q28884116
+node/9551906162,Ès Sahel ساحل,Ès Sahel,ساحل,douar / hameau,confirmé OSM,-4.5475888,35.0055518,,,,Q28884114
+node/9551906163,Iyenatène اجانتين,Iyenatène,اجانتين,douar / hameau,confirmé OSM,-4.5490328,35.0109838,,,,Q28884115
+node/9551906164,Ioubare يوبار,Ioubare,يوبار,douar / hameau,confirmé OSM,-4.5418682,35.0139148,,,,Q28884112
+node/9551906165,Aït Brahim آيت إبراهيم,Aït Brahim,آيت إبراهيم,douar / hameau,confirmé OSM,-4.55706,35.0168625,,,,Q28884111
+node/9551906166,Aguercif اجرسيف,Aguercif,اجرسيف,douar / hameau,confirmé OSM,-4.526968,35.0932955,,,,Q28884092
+node/10301329761,Haddaka الحداقة,Haddaka,الحداقة,douar / hameau,confirmé OSM,-4.8461153,34.8622538,,,,Q28884179
+node/13484474983,Anjra Derdara انجرة الدردارة,Anjra Derdara,انجرة الدردارة,douar / hameau,confirmé OSM,-5.3088569,35.1597236,,,,
+node/13484474984,El Aachaïch لعشايش,El Aachaïch,لعشايش,douar / hameau,confirmé OSM,-5.3361315,35.2130537,,,,Q28884188
+node/13484474985,Gharouzime غروزيم,Gharouzime,غروزيم,douar / hameau,confirmé OSM,-5.2860735,35.1563988,,,,
+node/13484474986,Akarat اكرّاط,Akarat,اكرّاط,douar / hameau,confirmé OSM,-5.3188835,35.101905,,,,Q28884278
+node/13504038853,Ez Zaouia Sidi Issaf Tlidi الزاوية سيدي يوسف,Ez Zaouia Sidi Issaf Tlidi,الزاوية سيدي يوسف,douar / hameau,confirmé OSM,-5.5075221,35.160777,,,,Q28884366
+node/13504402947,Taounate تاونات,Taounate,تاونات,douar / hameau,confirmé OSM,-5.4634565,35.0573911,,,oui,Q28884349
+node/13504402948,Nouqra النقرة,Nouqra,النقرة,douar / hameau,confirmé OSM,-5.472324,35.0538405,,,,
+node/13504402949,Taouarichte توارشت,Taouarichte,توارشت,douar / hameau,confirmé OSM,-5.4394426,35.0575923,,,,Q28884350
+node/13504402950,Bni Assem Zitaniche بني عاصم زيطانيش,Bni Assem Zitaniche,بني عاصم زيطانيش,douar / hameau,confirmé OSM,-5.4072946,35.0686296,,,,
+node/13504402951,Beni Ahmed Allah بني حمد الله,Beni Ahmed Allah,بني حمد الله,douar / hameau,confirmé OSM,-5.3257436,35.0281434,,,,Q28884336
+node/13504402952,الليمونة,,الليمونة,douar / hameau,confirmé OSM,-5.3250501,35.0217137,,,,
+node/13504402953,Aïlla آيلّة,Aïlla,آيلّة,douar / hameau,confirmé OSM,-5.3198372,35.0283582,,,,Q28884333
+node/13504402954,Tifraouène تفراون,Tifraouène,تفراون,douar / hameau,confirmé OSM,-5.3172373,35.0070636,,,,Q28884334
+node/13504402955,El Ousseta الوسطى,El Ousseta,الوسطى,douar / hameau,confirmé OSM,-5.2816291,34.9877164,,,,Q28884311
+node/13504402956,Nejjarine النجارين,Nejjarine,النجارين,douar / hameau,confirmé OSM,-5.2917556,34.971716,,,,Q28884310
+node/13507844908,Agabalou اغبالو,Agabalou,اغبالو,douar / hameau,confirmé OSM,-5.407227,35.098257,,,,Q28884384
+node/13507844909,بنسعادة,,بنسعادة,douar / hameau,confirmé OSM,-5.3388036,35.0688891,,,,
+node/13507844910,Tifouzale تيفوزال,Tifouzale,تيفوزال,douar / hameau,confirmé OSM,-5.2703931,35.0714851,,,,Q28884198
+node/13510081065,المرج,,المرج,douar / hameau,confirmé OSM,-4.7230047,34.981783,,,,
+node/13510081068,Taghouna تغونة,Taghouna,تغونة,douar / hameau,confirmé OSM,-4.72753,34.948458,,,,Q28884157
+node/13510081069,جامع السيد,,جامع السيد,douar / hameau,confirmé OSM,-4.7431979,34.9456121,,,,Q28884159
+node/13510081070,El Sahel الساحل,El Sahel,الساحل,douar / hameau,confirmé OSM,-4.7488895,34.9480455,,,,Q28884160
+node/13510081071,Aoudal أودال,Aoudal,أودال,douar / hameau,confirmé OSM,-4.7566887,34.9528955,,,,Q28884161
+node/13510081072,Talaat Mdaoud تلانداود,Talaat Mdaoud,تلانداود,douar / hameau,confirmé OSM,-4.7739251,34.9518607,,,,Q28884162
+node/13510081073,امزرة,,امزرة,douar / hameau,confirmé OSM,-4.7792169,34.9583887,,,,Q28884164
+node/13512384824,Asrih اصريح,Asrih,اصريح,douar / hameau,confirmé OSM,-5.1375024,35.0553256,,,,Q28884219
+node/13512384825,El Kolla القلة,El Kolla,القلة,douar / hameau,confirmé OSM,-5.1103708,35.0569416,,,,Q28884212
+node/13512384826,Ahmadatène احمداتن,Ahmadatène,احمداتن,douar / hameau,confirmé OSM,-5.1023803,35.0562283,,,,
+node/13512384827,Tazia تزية,Tazia,تزية,douar / hameau,confirmé OSM,-5.1122906,35.0632765,,,,Q28884210
+node/13512384828,Tassafite تاسّافت,Tassafite,تاسّافت,douar / hameau,confirmé OSM,-5.0698984,35.071909,,,,Q28884227
+node/13512384830,El Harm الحرم,El Harm,الحرم,douar / hameau,confirmé OSM,-5.0668049,35.051964,,,,Q28884222
+node/13512384831,Izouljam إزلجام,Izouljam,إزلجام,douar / hameau,confirmé OSM,-5.0021573,35.0542882,,,,Q28883893
+node/13512384832,Zaouia Nourti زاوية النورتي,Zaouia Nourti,زاوية النورتي,douar / hameau,confirmé OSM,-5.0074603,35.0671039,,,,Q28884471
+node/13512384833,يسك,,يسك,douar / hameau,confirmé OSM,-4.9950029,35.0578824,,,,
+node/13512384834,Tachka تشكة,Tachka,تشكة,douar / hameau,confirmé OSM,-4.9495512,35.0429182,,,,Q28883894
+node/13512384835,El Khizana الخزانة,El Khizana,الخزانة,douar / hameau,confirmé OSM,-5.2326185,35.0438262,,,,Q28899000
+node/13512384836,Beni Outli بني اوتلي,Beni Outli,بني اوتلي,douar / hameau,confirmé OSM,-5.1937885,35.0288813,,,,Q28884205
+node/13512384837,Maakacha معكاشة,Maakacha,معكاشة,douar / hameau,confirmé OSM,-5.182416,35.0421513,,,,Q28884204
+node/13512384838,Bouzthate بوزطاط,Bouzthate,بوزطاط,douar / hameau,confirmé OSM,-5.1897133,35.0180589,,,,Q28884206
+node/13512384840,Abrouj ابروج,Abrouj,ابروج,douar / hameau,confirmé OSM,-5.1646758,34.9956703,,,,Q28884207
+node/13512384841,Zaouia Ziati زاوية الزياتي,Zaouiat Ziati,زاوية الزياتي,douar / hameau,confirmé OSM,-5.0717422,34.9593559,,,,Q28884232
+node/13512384842,Aalalech علالش,Aalalech,علالش,douar / hameau,confirmé OSM,-5.0347111,34.9438642,,,,
+node/13512384843,Timatine تيماثان,Timatine,تيماثان,douar / hameau,confirmé OSM,-5.0662098,34.951081,,,,Q28884251
+node/13512384844,سيدي احمد بن فرحي,,سيدي احمد بن فرحي,douar / hameau,confirmé OSM,-5.0947839,34.9537261,,,,
+node/13512384845,Tanghaya تنغاية,Tanghaya,تنغاية,village,confirmé OSM,-5.1290763,34.9761536,,,,Q28904753
+node/13512384846,Marje ez Zaïme مرج الزعيم,Marje ez Zaïme,مرج الزعيم,douar / hameau,confirmé OSM,-5.1069801,34.9893711,,,,Q28884255
+node/13512384847,Aznate ازنات,Aznate,ازنات,douar / hameau,confirmé OSM,-5.0944701,34.9925618,,,,Q28884256
+node/13512384848,Bouzina بوزينة,Bouzina,بوزينة,douar / hameau,confirmé OSM,-5.1206683,35.023629,,,,
+node/13512384849,Berranda برندة,Berranda,برندة,douar / hameau,confirmé OSM,-5.1164561,35.008919,,,,Q28884217
+node/13512384850,Atrafa اطرافة,Atrafa,اطرافة,douar / hameau,confirmé OSM,-5.1327463,35.0447884,,,,Q28884216
+node/13512384851,Ech Chebbarine شبارين,Ech Chebbarine,شبارين,douar / hameau,confirmé OSM,-5.1491014,35.0434499,,,,
+node/13512384852,Imatine اماتن,Imatine,اماتن,douar / hameau,confirmé OSM,-5.1169193,35.0417813,,,,Q28884211
+node/13512384853,Taounate تاونات,Taounate,تاونات,douar / hameau,confirmé OSM,-5.0953187,35.0394152,,,oui,Q28884213
+node/13513117927,Ireghlane أجلوان,Ireghlane,أجلوان,douar / hameau,confirmé OSM,-5.0832381,35.035147,,,,Q28884221
+node/13513117928,Skifa اسقيفة,Skifa,اسقيفة,douar / hameau,confirmé OSM,-5.0870145,35.0263137,,,,Q28884257
+node/13513117929,Bountayer بونطاير,Bountayer,بونطاير,douar / hameau,confirmé OSM,-5.0569506,35.0121014,,,,Q28884260
+node/13513117930,Aït Tiyit آيتيت,Aït Tiyit,آيتيت,douar / hameau,confirmé OSM,-5.0510042,35.0185426,,,,Q28884258
+node/13513117931,Tamdit تمضية,Tamdit,تمضية,douar / hameau,confirmé OSM,-5.0401249,35.0080457,,,,Q28884244
+node/13513117932,Asserdoune اسردون,Asserdoune,اسردون,douar / hameau,confirmé OSM,-5.0639905,34.992665,,,,Q28884254
+node/13513117933,Taliouane تاليوان,Taliouane,تاليوان,douar / hameau,confirmé OSM,-5.0328383,34.9861465,,,oui,Q28884249
+node/13513117934,Ahlimate أحليمت,Ahlimate,أحليمت,douar / hameau,confirmé OSM,-5.0125321,34.9313504,,,,Q28884148
+node/13513117935,Boussadoune بوسادون,Boussadoune,بوسادون,douar / hameau,confirmé OSM,-5.0330084,34.9206532,,,,Q28884144
+node/13513117936,El Mizab الميزاب,El Mizab,الميزاب,douar / hameau,confirmé OSM,-5.0019945,34.9234885,,,,
+node/13513117937,Ankoude عنقود,Ankoude,عنقود,douar / hameau,confirmé OSM,-4.9941132,34.9251516,,,,Q28884146
+node/13513117938,Al Haouta Kahla الهوتة الكحلة,Al Haouta Kahla,الهوتة الكحلة,douar / hameau,confirmé OSM,-4.9625356,34.9267447,,,,Q28884139
+node/13513117939,Boussellame بوسلاّم,Boussellame,بوسلاّم,douar / hameau,confirmé OSM,-4.957592,34.9082667,,,,Q28884137
+node/13513117940,العداوي,,العداوي,douar / hameau,confirmé OSM,-4.9465884,34.9085737,,,,
+node/13513117941,Tafaziouane تافازيوان,Tafaziouane,تافازيوان,douar / hameau,confirmé OSM,-4.9378763,34.9210537,,,,
+node/13513117942,Zazou زازو,Zazou,زازو,douar / hameau,confirmé OSM,-4.9137236,34.9273265,,,,Q28884182
+node/13513117943,Ayla أيلة,Ayla,أيلة,douar / hameau,confirmé OSM,-4.9592427,34.9488084,,,,Q28883903
+node/13513117944,Akounsane أكمسان,Akounsane,أكمسان,douar / hameau,confirmé OSM,-4.9349049,34.9554523,,,,Q28883904
+node/13513117945,Tammat Aotmane تمث عثمان,Tammat Aotmane,تمث عثمان,douar / hameau,confirmé OSM,-4.907173,34.9774726,,,,
+node/13513117946,Tamelzit تملزيت,Tamelzit,تملزيت,douar / hameau,confirmé OSM,-4.9491312,35.0074896,,,,Q28883902
+node/13513117947,Mazdad مزداد,Mazdad,مزداد,douar / hameau,confirmé OSM,-4.9625319,34.9919865,,,,Q28883901
+node/13513117948,Beni Riane بني ريان,Beni Riane,بني ريان,douar / hameau,confirmé OSM,-4.9527584,34.9777565,,,,Q28883905
+node/13513117949,تزلافا,,تزلافا,douar / hameau,confirmé OSM,-4.9137774,34.9930946,,,,Q28883908
+node/13513117950,Boughaït بوغيت,Boughaït,بوغيت,douar / hameau,confirmé OSM,-4.9597394,35.0045472,,,,
+node/13513117951,Machète مشات,Machète,مشات,douar / hameau,confirmé OSM,-4.9697763,35.0150853,,,,Q28883899
+node/13513117952,El Anasser العناصر,El Anasser,العناصر,village,confirmé OSM,-4.9873612,35.0152922,,,,Q28883896
+node/13513117953,Talamlolet تلاملولت,Talamlolet,تلاملولت,village,confirmé OSM,-4.9913892,34.9952749,,,,Q28883897
+node/13513232273,Ichouquine إشوكن,Ichouquine,إشوكن,douar / hameau,confirmé OSM,-4.8739784,35.0278843,,,,Q28884018
+node/13513232274,Ioulassine إيوولاسين,Ioulassine,إيوولاسين,douar / hameau,confirmé OSM,-4.8886372,35.0400116,,,,Q28884017
+node/13513232275,Ifartane افرطان,Ifartane,افرطان,douar / hameau,confirmé OSM,-4.8484138,34.9718731,,,,Q28883917
+node/13513232277,Azemour أزمور,Azemour,أزمور,douar / hameau,confirmé OSM,-4.8376536,34.9465601,,,,
+node/13513232278,Taourarte تاورات,Taourarte,تاورات,douar / hameau,confirmé OSM,-4.8313431,34.944141,,,oui,Q28883919
+node/13513232279,اوكسلام,,اوكسلام,douar / hameau,confirmé OSM,-4.7964677,34.9431872,,,,Q28884171
+node/13513232280,Ouezzine اوزين,Ouezzine,اوزين,douar / hameau,confirmé OSM,-4.8068184,34.9612739,,,,Q28884172
+node/13513249500,Acheddad مدشر,Acheddad,مدشر,douar / hameau,confirmé OSM,-4.8522246,35.025896,,,,Q28884020
+node/13513254195,Imenkouren إمنكورن,Imenkouren,إمنكورن,douar / hameau,confirmé OSM,-4.5687679,34.9785563,,,,Q28884131
+node/13513254196,بني عمارت,,بني عمارت,douar / hameau,confirmé OSM,-4.6444559,34.9940071,,,,
+node/13513254197,Tarechdalt ترجدالت,Tarechdalt,ترجدالت,douar / hameau,confirmé OSM,-4.567613,34.9625322,,,,Q28884132
+node/13513301401,Atbache أطباش,Atbache,أطباش,douar / hameau,confirmé OSM,-4.8327517,35.0196059,,,,Q28884038
+node/13513301402,Mouetti موطي,Mouetti,موطي,douar / hameau,confirmé OSM,-4.8497646,35.0113009,,,,Q28884035
+node/13513301403,Amrhal أمرحال,Amrhal,أمرحال,douar / hameau,confirmé OSM,-4.8342956,35.0133725,,,,Q28884036
+node/13513301404,Boukamel بوكامل,Boukamel,بوكامل,douar / hameau,confirmé OSM,-4.815437,35.0182366,,,,Q28884039
+node/13513301405,Tyghassayane تيغاسايان,Tyghassayane,تيغاسايان,douar / hameau,confirmé OSM,-4.8040729,35.0059031,,,,Q28884034
+node/13513301406,Tasmilt تاسميلت,Tasmilt,تاسميلت,douar / hameau,confirmé OSM,-4.767111,34.9987652,,,,Q28884031
+node/13513301407,Hassonen حسونان,Hassonen,حسونان,douar / hameau,confirmé OSM,-4.7744889,35.0006619,,,,
+node/13513373080,Hommar الحومار,Hommar,الحومار,douar / hameau,confirmé OSM,-5.4428413,35.106437,,,,
+node/13513373081,El Harakate الحراقات,El Harakate,الحراقات,douar / hameau,confirmé OSM,-5.3618431,35.0775131,,,,
+node/13520490016,Maaza المعزة,Maaza,المعزة,douar / hameau,confirmé OSM,-5.4405237,35.1952997,,,,Q28884358
+node/13520490017,Ziadna الزيادنة,Ziadna,الزيادنة,douar / hameau,confirmé OSM,-5.4511473,35.1807471,,,,Q28884357
+node/13520490018,Aarjob أعرقوب,Aarkob,أعرقوب,douar / hameau,confirmé OSM,-4.8369598,35.2679634,,,,Q28884416
+node/13520490019,El Mahmoud المحمود,El Mahmoud,المحمود,douar / hameau,confirmé OSM,-4.8916034,35.2263684,,,,Q28884409
+node/13520490021,Tioueghza تيواغزا,Tioueghza,تيواغزا,douar / hameau,confirmé OSM,-4.9889807,35.2684372,,,,
+node/13585794348,لحواط,,لحواط,douar / hameau,confirmé OSM,-4.6366289,35.1936663,,,,
+node/13585794349,Tala Aabbou تلاعبو,Tala Aabbou,تلاعبو,douar / hameau,confirmé OSM,-4.6494535,35.171591,,,,Q28884080
+node/13585794350,El Azib Takemout لعزيب,El Azib Takemout,لعزيب,douar / hameau,confirmé OSM,-4.6225907,35.171849,,,,
+node/13585794351,Idakaren يداقارن,Idakaren,يداقارن,douar / hameau,confirmé OSM,-4.6049135,35.1670438,,,,
+node/13585794352,تلانتازرت,,تلانتازرت,douar / hameau,confirmé OSM,-4.6117533,35.1564663,,,,Q28884071
+node/13585794353,Bou Selam بوسلام,Bou Selam,بوسلام,douar / hameau,confirmé OSM,-4.6258651,35.1433954,,,,Q28884070
+node/13585794354,Toujit طوجيت,Toujit,طوجيت,douar / hameau,confirmé OSM,-4.5853127,35.1385682,,,,
+node/13585794355,Titoula تيثولة,Titoula,تيثولة,douar / hameau,confirmé OSM,-4.548254,35.117894,,,,Q28884073
+node/13585794356,Taghlit تاݣليث,Taghlit,تاݣليث,douar / hameau,confirmé OSM,-4.5329247,35.1305471,,,,Q28884088
+node/13585794357,Taghzout تاغزوت,Taghzout,تاغزوت,douar / hameau,confirmé OSM,-4.5360938,35.1387743,,,,Q28884078
+node/13585794358,إحفراون,,إحفراون,douar / hameau,confirmé OSM,-4.5378748,35.1791091,,,,
+node/13585794359,Sidi Fatouh سيدي فتوح,Sidi Fatouh,سيدي فتوح,douar / hameau,confirmé OSM,-4.5145483,35.1740779,,,,
+node/13585794361,Afza أفزة,Afza,أفزة,douar / hameau,confirmé OSM,-4.4971272,35.1757068,,,,
+node/13585794362,Aguermalek اجرمالك,Aguermalek,اجرمالك,douar / hameau,confirmé OSM,-4.5155296,35.121711,,,,Q28884095
+node/13585794363,Ayoul ايول,Ayoul,ايول,douar / hameau,confirmé OSM,-4.5216394,35.1003701,,,,Q28884093
+node/13585794364,Oulemsa ولمسة,Oulemsa,ولمسة,douar / hameau,confirmé OSM,-4.6663771,35.155295,,,,Q28884082
+node/13585871885,Timzorga تيمزورقا,Timzorga,تيمزورقا,douar / hameau,confirmé OSM,-4.7239186,35.2128375,,,,
+node/13585871886,Taghassa تغسا,Taghassa,تغسا,douar / hameau,confirmé OSM,-4.7354375,35.2208458,,,,Q28883866
+node/13585871887,Azaghar Moussa أزغار موسى,Azaghar Moussa,أزغار موسى,douar / hameau,confirmé OSM,-4.7633251,35.2041177,,,,Q28883869
+node/13585871888,Arguil أرݣيل,Arguil,أرݣيل,douar / hameau,confirmé OSM,-4.7646107,35.1998524,,,,Q28883868
+node/13585871889,Tiouaalane تنوالن,Tiouaalane,تنوالن,douar / hameau,confirmé OSM,-4.7181032,35.2034313,,,,Q28883886
+node/13585871890,Tazlate تزلات,Tazlate,تزلات,douar / hameau,confirmé OSM,-4.7790646,35.1861842,,,,Q28883878
+node/13585871891,En Naliène الناليين,En Naliène,الناليين,douar / hameau,confirmé OSM,-4.7917319,35.191512,,,,Q28883876
+node/13586921369,Ifériouène إفريون,Ifériouène,إفريون,douar / hameau,confirmé OSM,-4.7953852,35.1867987,,,,Q28883871
+node/13586921370,Amsfoul,Amsfoul,,douar / hameau,confirmé OSM,-4.7848517,35.185403,,,,
+node/13586921371,Akhlila اخليلة,Akhlila,اخليلة,douar / hameau,confirmé OSM,-4.827922,35.1577615,,,,Q28883892
+node/13586921372,Khanouba خنوبة,Khanouba,خنوبة,douar / hameau,confirmé OSM,-4.7555936,35.2108872,,,,Q28883867
+node/13586934955,Bouyehmed بويحمد,Bouyehmed,بويحمد,douar / hameau,confirmé OSM,-4.7234776,35.173843,,,,Q28884009
+node/13586934956,Abdelhamid عبد الحميد,Abdelhamid,عبد الحميد,douar / hameau,confirmé OSM,-4.7561549,35.1657935,,,,Q28883887
+node/13587136140,Zademet el Foki زدمات العليا,Zademet el Foki,زدمات العليا,douar / hameau,confirmé OSM,-4.7094923,35.1212243,,,,Q28883982
+node/13587136141,Aghil أغيل,Aghil,أغيل,douar / hameau,confirmé OSM,-4.7322316,35.1062448,,,,Q28883984
+node/13587136142,الجبل,,الجبل,douar / hameau,confirmé OSM,-4.7324959,35.1005188,,,,Q28883990
+node/13587136143,Beni Azeref بني يزرف,Beni Azeref,بني يزرف,douar / hameau,confirmé OSM,-4.7180323,35.098232,,,,Q28902476
+node/13587136144,Ed Dar أدار,Ed Dar,أدار,douar / hameau,confirmé OSM,-4.7404379,35.0857835,,,,Q28883989
+node/13587136145,Tazrout تازروت,Tazrout,تازروت,douar / hameau,confirmé OSM,-4.7591663,35.0854028,,,,Q28883991
+node/13587136146,Assifane أسيفان,Assifane,أسيفان,douar / hameau,confirmé OSM,-4.7626876,35.1055493,,,oui,Q28883992
+node/13587136147,Boumazighe بومازيغ,Boumazighe,بومازيغ,douar / hameau,confirmé OSM,-4.8019031,35.0996254,,,,Q28883994
+node/13587136148,Amelaouk أملاوك,Amelaouk,أملاوك,douar / hameau,confirmé OSM,-4.821079,35.1060917,,,,Q28883999
+node/13587136149,Beni Nsar بني نصار,Beni Nsar,بني نصار,douar / hameau,confirmé OSM,-4.8456931,35.1052675,,,,Q28884001
+node/13587136150,Tazate تازات,Tazate,تازات,douar / hameau,confirmé OSM,-4.8471381,35.0839881,,,,Q28884002
+node/13588250890,Ikourane إقوران,Ikourane,إقوران,douar / hameau,confirmé OSM,-4.7504773,35.1337739,,,,Q28883998
+node/13588250891,Tala Abd et Taleb تلانطالب,Tala Abd et Taleb,تلانطالب,douar / hameau,confirmé OSM,-4.7488897,35.1518985,,,,Q28884005
+node/13588551993,Chaïnour شينور,Chaïnour,شينور,douar / hameau,confirmé OSM,-4.505902,35.0958931,,,,Q28884096
+node/13588629611,Zaouia الزاوية,Zaouia,الزاوية,douar / hameau,confirmé OSM,-5.0172128,35.3993602,,,oui,Q28884606
+node/13588629612,Azenti ازنتي,Azenti,ازنتي,douar / hameau,confirmé OSM,-4.9988818,35.3666855,,,,Q28884605
+node/13588629613,Afirkane إفركان,Afirkane,إفركان,douar / hameau,confirmé OSM,-4.9529744,35.3200162,,,,Q28884388
+node/13588629616,Boussekkine بوسكن,Boussekkine,بوسكن,douar / hameau,confirmé OSM,-4.9598503,35.3089627,,,,Q28884387
+node/13588629617,Ichèrehane إشرحان,Ichèrehane,إشرحان,douar / hameau,confirmé OSM,-4.964068,35.2819071,,,,Q28884393
+node/13589490014,Taza تازة أشباك,Taza,تازة أشباك,douar / hameau,confirmé OSM,-4.8161102,35.2329131,,,,Q28884418
+node/13589490015,Issouka إيسوكة,Issouka,إيسوكة,douar / hameau,confirmé OSM,-4.8752689,35.2082928,,,,Q28884435
+node/13589490016,Ahlaoute احلاوت,Ahlaoute,احلاوت,douar / hameau,confirmé OSM,-4.9226476,35.2253587,,,,Q28884413
+node/13589490017,Amitkane أمطيقن,Amitkane,أمطيقن,douar / hameau,confirmé OSM,-4.9013186,35.233141,,,,Q28884411
+node/13589490018,Adouz أدوز,Adouz,أدوز,douar / hameau,confirmé OSM,-4.911747,35.2461799,,,,Q28884403
+node/13589490019,Boukrime بوكريم,Boukrime,بوكريم,douar / hameau,confirmé OSM,-4.9488688,35.2434812,,,,Q33833301
+node/13589490020,Dar Maïmoune دار ميمون,Dar Maïmoune,دار ميمون,douar / hameau,confirmé OSM,-4.9611855,35.247722,,,,Q28884391
+node/13592990909,Amdernan أمدرنان,Amdernan,أمدرنان,douar / hameau,confirmé OSM,-5.0174046,35.0831479,,,,Q28884467
+node/13592990910,Ezlaïma ازلايمة,Ezlaïma,ازلايمة,douar / hameau,confirmé OSM,-4.9533749,35.0699072,,,,Q28884460
+node/13592990911,El Ouadine الواديين,El Ouadiène,الواديين,douar / hameau,confirmé OSM,-4.9814415,35.0924537,,,,Q28884464
+node/13592990912,Asfourite عصفورت,Asfourite,عصفورت,douar / hameau,confirmé OSM,-4.9926531,35.0909701,,,,Q28884470
+node/13592990913,Assifane أسيفان,Assifane,أسيفان,douar / hameau,confirmé OSM,-4.9672795,35.1172057,,,oui,Q28884475
+node/13592990914,El Mizab المزاب,El Mizab,المزاب,douar / hameau,confirmé OSM,-4.9474526,35.1735979,,,,
+node/13592990915,Inesouane إنسوان,Inesouane,إنسوان,douar / hameau,confirmé OSM,-4.9436761,35.1692479,,,,Q28897394
+node/13592990916,Ihinnachine إحناشن,Ihinnachine,إحناشن,douar / hameau,confirmé OSM,-4.9950457,35.1740188,,,,Q28884484
+node/13592990917,Ikhorchache إخورشاش,Ikhorchache,إخورشاش,douar / hameau,confirmé OSM,-4.9928999,35.1889261,,,,Q28884490
+node/13592990918,Zaïtouna الزيتونة,Zaïtouna,الزيتونة,douar / hameau,confirmé OSM,-5.004766,35.187076,,,,Q28884493
+node/13592990920,Naïma النعيمة,Naïma,النعيمة,douar / hameau,confirmé OSM,-5.0196362,35.1973082,,,,Q28884497
+node/13592990921,Tazrout تزروت,Tazrout,تزروت,douar / hameau,confirmé OSM,-5.0156022,35.1949234,,,,Q28884498
+node/13593281131,Ikharemène إخريمن,Ikharemène,إخريمن,douar / hameau,confirmé OSM,-5.0548697,35.3065803,,,,Q28884525
+node/13593281132,Aguermloufe اكرملوف,Aguermloufe,اكرملوف,douar / hameau,confirmé OSM,-5.0478316,35.3232841,,,,
+node/13593856443,Azaghar أزغار,Azaghar,أزغار,douar / hameau,confirmé OSM,-5.0278115,35.2654891,,,oui,Q28884538
+node/13599520177,El Baïo,El Baïo,,douar / hameau,confirmé OSM,-5.0919915,35.3091719,,,,
+node/13599611342,Oura-ej-Jamaa ورا الجامع,Oura-ej-Jamaa,ورا الجامع,douar / hameau,confirmé OSM,-5.0533462,35.3830321,,,,Q28884609
+node/13599611343,Igrir أكرير,Igrir,أكرير,douar / hameau,confirmé OSM,-5.0733447,35.3820874,,,,Q28884613
+node/13605352638,Berga,Berga,,douar / hameau,confirmé OSM,-5.09045,35.405702,,,,
+node/13605352639,Sidi Amar سيدي عمار,Sidi Amar,سيدي عمار,douar / hameau,confirmé OSM,-5.100612,35.383948,,,,
+node/13605352641,Itahirane إطهران,Itahirane,إطهران,douar / hameau,confirmé OSM,-5.064489,35.375674,,,,Q28884615
+node/13605352642,El Makouel,El Makouel,,douar / hameau,confirmé OSM,-5.134203,35.360204,,,,
+node/13605352643,Afkir,Afkir,,douar / hameau,confirmé OSM,-5.06,35.36,,,,
+node/13605352644,El Aïdoua,El Aïdoua,,douar / hameau,confirmé OSM,-5.062969,35.357423,,,,
+node/13605352645,El Khoaïne,El Khoaïne,,douar / hameau,confirmé OSM,-5.082306,35.34101,,,,
+node/13605352648,El Bleh,El Bleh,,douar / hameau,confirmé OSM,-5.105852,35.327293,,,,
+node/13605352650,Et Tnine,Et Tnine,,douar / hameau,confirmé OSM,-5.050292,35.307924,,,oui,
+node/13605352652,Taasaht,Taasaht,,douar / hameau,confirmé OSM,-4.930125,35.287527,,,,
+node/13605352653,Sidi Berria,Sidi Berria,,douar / hameau,confirmé OSM,-4.965395,35.285896,,,,
+node/13605352658,Azaghar أزغار,Azaghar,أزغار,douar / hameau,confirmé OSM,-4.896613,35.248745,,,oui,Q28884396
+node/13605352659,Assenoual,Assenoual,,douar / hameau,confirmé OSM,-5.024105,35.236806,,,,
+node/13605352660,Taourate تاورات إناطن,Taourarte,تاورات إناطن,douar / hameau,confirmé OSM,-4.958997,35.223209,,,,Q28884434
+node/13605352661,Beni Bouker,Beni Bouker,,douar / hameau,confirmé OSM,-5.125712,35.199631,,,,
+node/13605373187,Sidi Dag,Sidi Dag,,douar / hameau,confirmé OSM,-4.768583,35.20276,,,,
+node/13605373188,Tabarrante,Tabarrante,,douar / hameau,confirmé OSM,-4.666396,35.180369,,,,
+node/13605373189,Afrat افريوت,Afrat,افريوت,douar / hameau,confirmé OSM,-4.775203,35.175129,,,,Q28883880
+node/13605373190,Imezoughouène امزوغن,Imezoughouène,امزوغن,douar / hameau,confirmé OSM,-4.514551,35.171931,,,,Q28884091
+node/13605373193,El Arara لعرعار,El Arara,لعرعار,douar / hameau,confirmé OSM,-4.648401,35.162091,,,,Q28884081
+node/13605373194,Afghal افغال,Afghal,افغال,douar / hameau,confirmé OSM,-4.721077,35.158996,,,,Q28884003
+node/13605373195,Dahar Tagant,Dahar Tagant,,douar / hameau,confirmé OSM,-4.5778622,35.1522746,,,,
+node/13605373196,Talaoujahoume تلامحمد,Talaoujahoume,تلامحمد,douar / hameau,confirmé OSM,-4.7818622,35.1494797,,,oui,Q28883890
+node/13605373197,Beni bou Haraït بني بوحرايش,Beni bou Haraït,بني بوحرايش,douar / hameau,confirmé OSM,-4.814674,35.142989,,,,Q28883870
+node/13605373198,Ben Sédrate بني سدرات,Ben Sédrate,بني سدرات,douar / hameau,confirmé OSM,-4.776561,35.1301933,,,,Q28883993
+node/13605376301,Sidi Abd el Kader سيدي عبد القادر,Sidi Abd el Kader,سيدي عبد القادر,douar / hameau,confirmé OSM,-4.543727,35.096064,,,,
+node/13605376304,Agni Ouassaï,Agni Ouassaï,,douar / hameau,confirmé OSM,-4.506884,35.079836,,,,
+node/13605376305,Beni Mekéil بني مكاتيل,Beni Mekéil,بني مكاتيل,douar / hameau,confirmé OSM,-4.499102,35.0879701,,,,Q28902405
+node/13605376306,Aït Akob,Aït Akob,,douar / hameau,confirmé OSM,-4.66123,35.064182,,,,
+node/13605376308,Amlaouk املوحة,Amlaouk,املوحة,douar / hameau,confirmé OSM,-4.749631,35.057171,,,,Q28884029
+node/13605376309,Maokis,Maokis,,douar / hameau,confirmé OSM,-4.716027,35.053075,,,,
+node/13605376310,Assaki اساكى,Assaki,اساكى,douar / hameau,confirmé OSM,-4.684674,35.042214,,,,Q27527968
+node/13605376311,Tala Messala Toutal تلامزالة طوطال,Tala Messala Toutal,تلامزالة طوطال,douar / hameau,confirmé OSM,-4.521636,35.037454,,,,Q28904476
+node/13605376312,Ghamba خامبي,Ghamba,خامبي,douar / hameau,confirmé OSM,-4.592128,35.036888,,,,Q28884130
+node/13605376313,Sidi Sohol,Sidi Sohol,,douar / hameau,confirmé OSM,-4.756679,35.032952,,,,
+node/13605376314,Amiadi أميادي,Amiadi,أميادي,douar / hameau,confirmé OSM,-4.777566,35.0277366,,,,Q28884027
+node/13605376317,Tiferkouiouène تفركيون,Tiferkouiouène,تفركيون,douar / hameau,confirmé OSM,-4.6611508,35.0147268,,,,Q28883966
+node/13605376319,Beni Haméid بني حمايد,Beni Haméid,بني حمايد,douar / hameau,confirmé OSM,-4.606888,35.000738,,,,Q28902200
+node/13605376323,Bou Chia بني شيا,Bou Chia,بني شيا,douar / hameau,confirmé OSM,-4.822743,34.966662,,,,Q28883918
+node/13605376330,Beni Khiar بني خيار,Beni Khiar,بني خيار,douar / hameau,confirmé OSM,-4.733333,34.95,,,,Q28902219
+node/13605376333,Amessougane امزوغن,Amessougane,امزوغن,douar / hameau,confirmé OSM,-4.73,34.95,,,,Q28884158
+node/13605376339,Feddane el Hina,Feddane el Hina,,douar / hameau,confirmé OSM,-4.7,34.93,,,,
+node/13605376344,Sidi Bouhaja,Sidi Bouhaja,,douar / hameau,confirmé OSM,-4.75,34.91,,,,
+node/13605376347,El Mikafa,El Mikafa,,douar / hameau,confirmé OSM,-4.8,34.91,,,,
+node/13605448784,El Khokh,El Khokh,,douar / hameau,confirmé OSM,-5.168591,35.363934,,,,
+node/13605459112,Draouène,Draouène,,douar / hameau,confirmé OSM,-5.1853175,35.3032034,,,,
+node/13605459117,Issibane,Issibane,,douar / hameau,confirmé OSM,-5.2020092,35.2884805,,,,
+node/13605459120,Honoulo,Honoulo,,douar / hameau,confirmé OSM,-5.1878606,35.2828163,,,,
+node/13605459125,El Aouina,El Aouina,,douar / hameau,confirmé OSM,-5.149761,35.2731864,,,,
+node/13605459130,El Khemis الخميس,El Khemis,الخميس,douar / hameau,confirmé OSM,-5.179745,35.24421,,,,
+node/13605459136,Taguessout,Taghzout,تاغزوت,douar / hameau,confirmé OSM,-5.24281,35.231457,,,,
+node/13605459137,Aordane عرضون,Aordane,عرضون,douar / hameau,confirmé OSM,-5.210364,35.230391,,,,
+node/13605459138,Haouma,Haouma,,douar / hameau,confirmé OSM,-5.18791,35.226708,,,,
+node/13605459140,Beni Boucheddad بني بوشداد,Beni Boucheddad,بني بوشداد,douar / hameau,confirmé OSM,-5.206677,35.213841,,,,Q28902157
+node/13605459141,Ibendriès,Ibendriès,,douar / hameau,confirmé OSM,-5.256083,35.211533,,,,
+node/13605459142,Foukia,Foukia,,douar / hameau,confirmé OSM,-5.277751,35.210291,,,,
+node/13605459143,El Maouzkir,El Maouzkir,,douar / hameau,confirmé OSM,-5.378947,35.209967,,,,
+node/13605459144,Sidi Amar el Hadi,Sidi Amar el Hadi,,douar / hameau,confirmé OSM,-5.330463,35.207826,,,,
+node/13605459145,Assahadène,Assahadène,,douar / hameau,confirmé OSM,-5.377194,35.207755,,,,
+node/13605459146,Haoutiène,Haoutiène,,douar / hameau,confirmé OSM,-5.1553023,35.2003669,,,,
+node/13605459147,Emkhams Amsiène,Emkhams Amsiène,,douar / hameau,confirmé OSM,-5.369981,35.19696,,,,
+node/13605459149,Taourirt تاورارت,Taourirt,تاورارت,douar / hameau,confirmé OSM,-5.1637564,35.1827394,,,,Q28884550
+node/13605459150,Sidi Jel,Sidi Jel,,douar / hameau,confirmé OSM,-5.124538,35.180425,,,,
+node/13605459151,Beni Saïder,Beni Saïder,,douar / hameau,confirmé OSM,-5.325278,35.178442,,,,
+node/13605459152,Aïn el Haoussi,Aïn el Haoussi,,douar / hameau,confirmé OSM,-5.276177,35.178392,,,,
+node/13605599181,Idhit,Idhit,,douar / hameau,confirmé OSM,-4.874104,35.263513,,,,
+node/13605599183,Beni Fenser بني فنزر,Beni Fenser,بني فنزر,douar / hameau,confirmé OSM,-4.996503,35.166976,,,,Q28902340
+node/13605599184,Imesseritène,Imesseritène,,douar / hameau,confirmé OSM,-5.12909,35.161699,,,,
+node/13605599185,Lesbal,Lesbal,,douar / hameau,confirmé OSM,-4.990374,35.157443,,,,
+node/13605599186,Tamsine,Tamsine,,douar / hameau,confirmé OSM,-4.9419689,35.1528004,,,,
+node/13605599187,El Aacoch,El Aacoch,,douar / hameau,confirmé OSM,-5.074993,35.152063,,,,
+node/13605599188,Talaa Choudar,Talaa Choudar,,douar / hameau,confirmé OSM,-5.099363,35.150819,,,,
+node/13605599190,Aghil Tassafète,Aghil Tassafète,,douar / hameau,confirmé OSM,-4.870942,35.137784,,,,
+node/13605599191,Boukhalid بوخالد,Boukhalid,بوخالد,douar / hameau,confirmé OSM,-4.887027,35.136317,,,,Q28884421
+node/13605599193,Timsitam تيمسيتام,Timsitam,تيمسيتام,douar / hameau,confirmé OSM,-5.018346,35.127186,,,,
+node/13605599194,Aouna آونة,Aouna,آونة,douar / hameau,confirmé OSM,-4.9740515,35.1101091,,,,Q35175803
+node/13605599195,Iguessalène,Iguessalène,,douar / hameau,confirmé OSM,-5.2012053,35.1128875,,,,
+node/13605599196,Aonsar,Aonsar,,douar / hameau,confirmé OSM,-5.070357,35.108213,,,,
+node/13605599197,Ikelaïène,Ikelaïène,,douar / hameau,confirmé OSM,-5.184312,35.104768,,,,
+node/13605599198,Bounni,Bounni,,douar / hameau,confirmé OSM,-5.032054,35.10225,,,,
+node/13605599199,Sidi bou Assel,Sidi bou Assel,,douar / hameau,confirmé OSM,-5.009986,35.094844,,,,
+node/13605599200,Adrissène إدريسين,Adrissène,إدريسين,douar / hameau,confirmé OSM,-5.051133,35.0947,,,,
+node/13605620201,El Kantara,El Kantara,,douar / hameau,confirmé OSM,-5.1062616,35.0975932,,,,
+node/13605620202,Mongoch مونكوش,Mongoch,مونكوش,douar / hameau,confirmé OSM,-4.977324,35.0864845,,,,
+node/13605620203,Iordane,Iordane,,douar / hameau,confirmé OSM,-5.094033,35.089687,,,,
+node/13605620204,Sefliène,Sefliène,,douar / hameau,confirmé OSM,-5.081166,35.087251,,,,
+node/13605620205,Sidi Tahami,Sidi Tahami,,douar / hameau,confirmé OSM,-5.055577,35.086419,,,,
+node/13605620206,Tamkassert,Tamkassert,,douar / hameau,confirmé OSM,-4.932933,35.08564,,,,
+node/13605620207,Mataa متاع,Mataa,متاع,douar / hameau,confirmé OSM,-5.002329,35.083948,,,,Q28884468
+node/13605620208,Haouta,Haouta,,douar / hameau,confirmé OSM,-5.135078,35.071297,,,oui,
+node/13605620209,Sidi Morfi,Sidi Morfi,,douar / hameau,confirmé OSM,-5.167471,35.071127,,,,
+node/13605620210,Oulad Sidi Amar,Oulad Sidi Amar,,douar / hameau,confirmé OSM,-4.997894,35.059699,,,,
+node/13605620211,El Had,El Had,,douar / hameau,confirmé OSM,-5.066402,35.05915,,,,
+node/13605620212,Taïnza تاينزة,Taïnza,تاينزة,douar / hameau,confirmé OSM,-5.063247,35.056814,,,,Q28884223
+node/13605620213,Agriri,Agriri,,douar / hameau,confirmé OSM,-5.108911,35.052066,,,,
+node/13605620214,Sidi Hajj Kassène,Sidi Hajj Kassène,,douar / hameau,confirmé OSM,-5.059568,35.047411,,,,
+node/13605620215,Aalam el Foki,Aalam el Foki,,douar / hameau,confirmé OSM,-5.125668,35.040679,,,,
+node/13605620216,Aholaf,Aholaf,,douar / hameau,confirmé OSM,-5.135277,35.040455,,,,
+node/13605620219,Sidi Bounsis,Sidi Bounsis,,douar / hameau,confirmé OSM,-5.054619,35.02153,,,,
+node/13605620220,Dedlou,Dedlou,,douar / hameau,confirmé OSM,-5.186809,35.01678,,,,
+node/13605620221,Kreksène,Kreksène,,douar / hameau,confirmé OSM,-5.0624583,35.0085041,,,,
+node/13605620222,Oulad Abdelhak,Oulad Abdelhak,,douar / hameau,confirmé OSM,-5.185571,35.004398,,,,
+node/13605620223,Dar Fokia,Dar Fokia,,douar / hameau,confirmé OSM,-5.056221,35.003649,,,,
+node/13605620224,Ardoua,Ardoua,,douar / hameau,confirmé OSM,-5.051268,35.002215,,,,
+node/13605620225,Kondia القندية,Kondia,القندية,douar / hameau,confirmé OSM,-4.95,35.0,,,,Q28883906
+node/13605620226,Sidi Bréek,Sidi Bréek,,douar / hameau,confirmé OSM,-4.978195,34.997744,,,,
+node/13605620227,El Matraou,El Matraou,,douar / hameau,confirmé OSM,-4.9,34.98,,,,
+node/13605744196,Afertène ⴰⴼⵔⵜⴰⵏ افرطان,Afertène,افرطان,douar / hameau,confirmé OSM,-5.477437,35.203783,,,,Q28884360
+node/13605744199,Adrou ادرو,Adrou,ادرو,douar / hameau,confirmé OSM,-5.455403,35.197708,,,,Q28884359
+node/13605775401,Taglimet تغليمن,Taglimet,تغليمن,douar / hameau,confirmé OSM,-5.498898,35.195961,,,,Q28884361
+node/13605775402,Alam de Beni Telid بني تليد,Alam de Beni Telid,بني تليد,douar / hameau,confirmé OSM,-5.496632,35.193203,,,,Q28902178
+node/13605775404,Arekchou اروكشو,Arekchou,اروكشو,douar / hameau,confirmé OSM,-5.494226,35.18344,,,,Q28884362
+node/13605775407,Beni Amar بني عمار,Beni Amar,بني عمار,douar / hameau,confirmé OSM,-5.480969,35.178658,,,,Q28884363
+node/13605775408,Ikbira اقبيرة,Ikbira,اقبيرة,douar / hameau,confirmé OSM,-5.495006,35.177751,,,,
+node/13605775409,El Haouta الهوتة,El Haouta,الهوتة,douar / hameau,confirmé OSM,-5.524316,35.17599,,,,Q28884365
+node/13605775410,Sidi Embarek,Sidi Embarek,,douar / hameau,confirmé OSM,-5.474329,35.173307,,,,
+node/13605775417,Sidi Abd er Rahmane,Sidi Abd er Rahmane,,douar / hameau,confirmé OSM,-5.4993065,35.1571825,,,oui,
+node/13605775418,Sidi Lahsène,Sidi Lahsène,,douar / hameau,confirmé OSM,-5.5113351,35.1563446,,,oui,
+node/13605775425,Tiarta تيرطة,Tiarta,تيرطة,douar / hameau,confirmé OSM,-5.446517,35.138374,,,,
+node/13605775428,Beni Jlid,Beni Jlid,,douar / hameau,confirmé OSM,-5.456467,35.128908,,,,
+node/13605775429,Sidi Moulay Cherif,Sidi Moulay Cherif,,douar / hameau,confirmé OSM,-5.496903,35.121548,,,,
+node/13605775431,Talafelt تلافلت,Talafelt,تلافلت,douar / hameau,confirmé OSM,-5.497349,35.1165419,,,,Q28884369
+node/13605775433,Sidi Vissir,Sidi Vissir,,douar / hameau,confirmé OSM,-5.48,35.11757,,,,
+node/13605775434,Amrazi أمرازي,Amrazi,أمرازي,douar / hameau,confirmé OSM,-5.452921,35.113457,,,,Q28884379
+node/13605775438,Oulad ben Allal أولاد بنعلال,Oulad ben Allal,أولاد بنعلال,douar / hameau,confirmé OSM,-5.476398,35.103992,,,,Q28884374
+node/13605775444,Sidi Mohammed Talab,Sidi Mohammed Talab,,douar / hameau,confirmé OSM,-5.469514,35.067071,,,,
+node/13605775448,Sidi Abdenor,Sidi Abdenor,,douar / hameau,confirmé OSM,-5.465701,35.054776,,,,
+node/13606539463,Beni Zijjaïl بني يجل,Beni Zijjaïl,بني يجل,douar / hameau,confirmé OSM,-5.100489,34.955669,,,,Q28884234
+node/13606539464,Sidi Salah,Sidi Salah,,douar / hameau,confirmé OSM,-5.117037,34.933714,,,,
+node/13606539466,Isalhène اصلاحن,Isalhène,اصلاحن,douar / hameau,confirmé OSM,-4.8457676,34.9409704,,,,Q28883920
+node/13606539467,Mesgane,Mesgane,,douar / hameau,confirmé OSM,-4.9,34.91,,,,
+node/13606539468,Tasiène,Tasiène,,douar / hameau,confirmé OSM,-4.91,34.91,,,,
+node/13606539470,Gharbal غربال,Gharbal,غربال,douar / hameau,confirmé OSM,-5.027331,34.903421,,,,Q28884143
+node/13606539472,Acherodène,Acherodène,,douar / hameau,confirmé OSM,-4.83,34.9,,,,
+node/13606539473,Mahzène,Mahzène,,douar / hameau,confirmé OSM,-4.96,34.9,,,,
+node/13606539474,Aslaf ازلاف,Aslaf,ازلاف,douar / hameau,confirmé OSM,-4.983939,34.890363,,,,Q28884136
+node/13606539475,Assalli اسلي,Assalli,اسلي,douar / hameau,confirmé OSM,-4.875103,34.880595,,,,Q28884176
+node/13606539476,Mahli محلي,Mahli,محلي,douar / hameau,confirmé OSM,-4.833212,34.871154,,,,Q28884175
+node/13606539477,Azmamra المعاصرة,Azmamra,المعاصرة,douar / hameau,confirmé OSM,-5.04,34.87,,,,Q28883923
+node/13606539480,El Arba,El Arba,,douar / hameau,confirmé OSM,-4.83,34.86,,,,
+node/13606539481,Dar Amekouil,Dar Amekouil,,douar / hameau,confirmé OSM,-4.85,34.86,,,,
+node/13606539483,Taïda تايدة,Taïda,تايدة,douar / hameau,confirmé OSM,-4.8979401,34.8578871,,,,Q28884177
+node/13606539484,Sidi Borboa,Sidi Borboa,,douar / hameau,confirmé OSM,-5.1776092,34.8589754,,,,
+node/13606539485,Adraouiène الدروايين,Adraouiène,الدروايين,douar / hameau,confirmé OSM,-5.104789,34.854007,,,,Q28883922
+node/13606539486,Sidi Lahsène,Sidi Lahsène,,douar / hameau,confirmé OSM,-4.988369,34.85,,,oui,
+node/13606539487,Aoumadène,Aoumadène,,douar / hameau,confirmé OSM,-4.93,34.85,,,,
+node/13606539488,Aqlala el Fokia اكلالة الفوقية,Aqlala el Fokia,اكلالة الفوقية,douar / hameau,confirmé OSM,-5.06,34.85,,,,Q28883926
+node/13606539490,Boulisène,Boulisène,,douar / hameau,confirmé OSM,-4.93,34.83,,,,
+node/13606552823,Sidi Mohammed Derrak,Sidi Mohammed Derrak,,douar / hameau,confirmé OSM,-5.423584,35.170633,,,,
+node/13606552824,Aïn el Bakar,Aïn el Bakar,,douar / hameau,confirmé OSM,-5.419765,35.163168,,,,
+node/13606552825,El Mcella,El Mcella,,douar / hameau,confirmé OSM,-5.419089,35.161519,,,,
+node/13606552826,Sidi Ali Maïmoun,Sidi Ali Maïmoun,,douar / hameau,confirmé OSM,-5.366249,35.154253,,,,
+node/13606552827,Sidi Serif,Sidi Serif,,douar / hameau,confirmé OSM,-5.433314,35.149762,,,,
+node/13606552828,Tioukal,Tioukal,,douar / hameau,confirmé OSM,-5.428588,35.140154,,,,
+node/13606552829,Amarah,Amarah,,douar / hameau,confirmé OSM,-5.256179,35.139314,,,,
+node/13606552830,Boualdine بوعالدين,Boualdine,بوعالدين,douar / hameau,confirmé OSM,-5.3539802,35.1363442,,,,Q28884285
+node/13606552831,Sidi Mohfi,Sidi Mohfi,,douar / hameau,confirmé OSM,-5.407933,35.137608,,,,
+node/13606552832,Arrasène,Arrasène,,douar / hameau,confirmé OSM,-5.231434,35.136248,,,,
+node/13606552833,Fokaïène,Fokaïène,,douar / hameau,confirmé OSM,-5.20541,35.135961,,,,
+node/13606552834,Aïn er Rami,Aïn er Rami,,douar / hameau,confirmé OSM,-5.275382,35.132597,,,,
+node/13606552835,Sidi Yahla Salah,Sidi Yahla Salah,,douar / hameau,confirmé OSM,-5.23373,35.125824,,,,
+node/13606552836,Armaouta,Armaouta,,douar / hameau,confirmé OSM,-5.251343,35.12494,,,,
+node/13606552837,Aghbalou,Aghbalou,,douar / hameau,confirmé OSM,-5.219728,35.107809,,,,
+node/13606552838,Beni Bouhar,Beni Bouhar,,douar / hameau,confirmé OSM,-5.413509,35.102568,,,,
+node/13606552839,Mezine المزين,Mezine,المزين,douar / hameau,confirmé OSM,-5.358405,35.102094,,,,Q28884274
+node/13606552841,Sidi Sabaa,Sidi Sabaa,,douar / hameau,confirmé OSM,-5.3178,35.095955,,,,
+node/13606552842,Achtaounouaghène شتنواغن,Achtaounouaghène,شتنواغن,douar / hameau,confirmé OSM,-5.377644,35.094555,,,,Q28884272
+node/13606552843,Sidi Ankod,Sidi Ankod,,douar / hameau,confirmé OSM,-5.414531,35.092502,,,,
+node/13606552844,Sidi Aghsora,Sidi Aghsora,,douar / hameau,confirmé OSM,-5.27907,35.07598,,,,
+node/13606552845,Bou Hamed بوحامد,Bou Hamed,بوحامد,douar / hameau,confirmé OSM,-5.379364,35.070386,,,,Q28902544
+node/13606552846,Sidi Rouida,Sidi Rouida,,douar / hameau,confirmé OSM,-5.315386,35.06696,,,,
+node/13606552847,Taïenza تينزة,Taïenza,تينزة,douar / hameau,confirmé OSM,-5.360319,35.063706,,,,Q28884341
+node/13606552848,Sidi Habah,Sidi Habah,,douar / hameau,confirmé OSM,-5.43742,35.059288,,,,
+node/13606552849,Haïkiouène أقدجيون,Haïkiouène,أقدجيون,douar / hameau,confirmé OSM,-5.235663,35.054769,,,,Q28884199
+node/13606552850,Taj Nasser تاج ناصر,Taj Nasser,تاج ناصر,douar / hameau,confirmé OSM,-5.328381,35.051104,,,,Q28884338
+node/13606552851,Sidi Bonor,Sidi Bonor,,douar / hameau,confirmé OSM,-5.378473,35.049528,,,,
+node/13606552852,Sidi Eskouri,Sidi Eskouri,,douar / hameau,confirmé OSM,-5.324468,35.04768,,,,
+node/13606552853,Amegri أمكري,Amegri,أمكري,douar / hameau,confirmé OSM,-5.426881,35.046051,,,oui,Q28884351
+node/13606552854,Taïrof,Taïrof,,douar / hameau,confirmé OSM,-5.2347923,35.0464789,,,,
+node/13606552855,Ed Dechriène الدشريين,Ed Dechriène,الدشريين,douar / hameau,confirmé OSM,-5.349183,35.039091,,,,Q28884337
+node/13606552857,Sidi Keriri,Sidi Keriri,,douar / hameau,confirmé OSM,-5.3458387,35.0348444,,,,
+node/13606552858,Sidi Moulay Echis,Sidi Moulay Echis,,douar / hameau,confirmé OSM,-5.407953,35.036465,,,,
+node/13606552859,Mezadiène المزاديين,Mezadiène,المزاديين,douar / hameau,confirmé OSM,-5.310823,35.031623,,,,Q28884332
+node/13606563503,Dar Bénéa,Dar Bénéa,,douar / hameau,confirmé OSM,-4.96,34.81,,,,
+node/13606563506,Talazammour تلازمور,Talazammour,تلازمور,douar / hameau,confirmé OSM,-5.1576389,34.8043696,,,,Q28904470
+node/13609738694,Touba توبى,Touba,توبى,douar / hameau,confirmé OSM,-5.266466,35.015419,,,,Q28884202
+node/13609738703,Sidi Abd er Rahmane Mekromi,Sidi Abd er Rahmane Mekromi,,douar / hameau,confirmé OSM,-5.31,35.003616,,,,
+node/13609738706,Sidi Boujakabor,Sidi Boujakabor,,douar / hameau,confirmé OSM,-5.312932,35.000684,,,,
+node/13609738749,Al Hrayeq الحرايق,Al Hrayeq,الحرايق,douar / hameau,confirmé OSM,-5.227361,34.950165,,,,Q28884317
+node/13609738758,Sidi Allal el Hajj,Sidi Allal el Hajj,,douar / hameau,confirmé OSM,-5.228143,34.94697,,,,
+node/13609738801,Al Balat البلاط,Al Balat,البلاط,douar / hameau,confirmé OSM,-5.199232,34.904616,,,,Q28884237
+node/13952823613,Imedrane امدران,Imedrane,امدران,douar / hameau,confirmé OSM,-4.778996,35.21828,,,,Q28883864
+node/13952823614,Tiourarane تورارن,,تورارن,douar / hameau,confirmé OSM,-4.66246,35.194637,,,,Q28884079
+node/13952823615,Sidi Driss,Sidi Driss,,douar / hameau,confirmé OSM,-4.800369,35.188856,,,,
+node/13952823616,Tamaïlte تمايلت,Tamaïlte,تمايلت,douar / hameau,confirmé OSM,-4.819102,35.17631,,,,Q28883882
+node/13952823617,Taza تازة,Taza,تازة,douar / hameau,confirmé OSM,-4.766765,35.175818,,,oui,Q28883888
+node/13952823619,Tarmastart تاسمر طاس,Tarmastart,تاسمر طاس,douar / hameau,confirmé OSM,-4.56246,35.173899,,,,Q28884076
+node/13952823621,Agarane اغرام,Agarane,اغرام,douar / hameau,confirmé OSM,-4.6159649,35.1588189,,,,Q28884089
+node/13952823622,Tanout تانوت,Tanout,تانوت,douar / hameau,confirmé OSM,-4.556679,35.155412,,,,Q28884075
+node/13952823624,Menouat منعات,Menouat,منعات,douar / hameau,confirmé OSM,-4.746989,35.148871,,,,Q28884007
+node/13952823625,Sidi Mohammed سيدي محمد,Sidi Mohammed,سيدي محمد,douar / hameau,confirmé OSM,-4.596433,35.146433,,,,
+node/13952823627,Talaouirta تلاورطا,Talaouirta,تلاورطا,douar / hameau,confirmé OSM,-4.800861,35.140209,,,,Q33833635
+node/13952823629,Bou Hannine بوحنيين,Bou Hannine,بوحنيين,douar / hameau,confirmé OSM,-4.603481,35.131476,,,,Q28884072
+node/13952823630,Sidi Abdallah سيدي عبد الله,Sidi Abdallah,سيدي عبد الله,douar / hameau,confirmé OSM,-4.5272913,35.1468454,,,,
+node/13952823631,Sidi Ali el Ouafi,Sidi Ali el Ouafi,,douar / hameau,confirmé OSM,-4.603727,35.127663,,,,
+node/13952823634,Imezoughène,Imezoughène,,douar / hameau,confirmé OSM,-4.65168,35.1046643,,,,
+node/13952823635,Ouaoukeda واوكدة,Ouaoukeda,واوكدة,douar / hameau,confirmé OSM,-4.588807,35.091882,,,,Q28909523
+node/13952823637,Bou Médour بومدو,Bou Médour,بومدو,douar / hameau,confirmé OSM,-4.559508,35.084756,,,,Q28884108
+node/13952823638,Tamarselt تمارسلت,Tamarselt,تمارسلت,douar / hameau,confirmé OSM,-4.59139,35.08369,,,,Q28884101
+node/13952823640,Melouha املوك,Melouha,املوك,douar / hameau,confirmé OSM,-4.738438,35.07353,,,,Q28884028
+node/13952823641,Boussiaf بوسياف,Boussiaf,بوسياف,douar / hameau,confirmé OSM,-4.8010351,35.0694102,,,,Q28884022
+node/13952823644,Tiéchart,Tiéchart,,douar / hameau,confirmé OSM,-4.632829,35.069963,,,,
+node/13952823645,Esgarène,Esgarène,,douar / hameau,confirmé OSM,-4.584779,35.067503,,,,
+node/13952823646,Beni Mourrak,Beni Mourrak,,douar / hameau,confirmé OSM,-4.6578493,35.1011922,,,,
+node/13952823647,Louda لود,Louda,لود,douar / hameau,confirmé OSM,-4.724528,35.0613903,,,,Q28883970
+node/13952823648,Aït el Haït,Aït el Haït,,douar / hameau,confirmé OSM,-4.6570277,35.0618195,,,,
+node/13952823649,Taghzout تغزوت,Taghzout,تغزوت,douar / hameau,confirmé OSM,-4.8168577,35.0649293,,,,Q28884023
+node/13952823650,Ihellitène,Ihellitène,,douar / hameau,confirmé OSM,-4.509178,35.063271,,,,
+node/13952823651,Agbalou اغبالو,Agbalou,اغبالو,douar / hameau,confirmé OSM,-4.802707,35.061955,,,,Q28884024
+node/13952823653,Bouscout,Bouscout,,douar / hameau,confirmé OSM,-4.48,35.06,,,,
+node/13952823655,Tarmast تارماست,Tarmast,تارماست,douar / hameau,confirmé OSM,-4.598893,35.056273,,,,Q28884104
+node/13959519265,Oulad Abdallah أولاد عبد الله,Oulad Abdallah,أولاد عبد الله,douar / hameau,confirmé OSM,-4.5472913,35.0168723,,,,Q28880217
+node/13964724972,Sidi Yahia Aarab,Sidi Yahia Aarab,,douar / hameau,confirmé OSM,-4.8847014,35.2988373,,,,
+node/13964724973,Tandemane تندمان,Tandemane,تندمان,douar / hameau,confirmé OSM,-4.9363032,35.3101408,,,,Q28904737
+node/13964724974,Taounat,Taounat,,douar / hameau,confirmé OSM,-4.867811,35.2734282,,,,
+node/13964724977,Tigrourt,Tigrourt,,douar / hameau,confirmé OSM,-4.9231,35.254893,,,,
+node/13964724979,Sidi Abd er Rahmane,Sidi Abd er Rahmane,,douar / hameau,confirmé OSM,-4.987484,35.236725,,,oui,
+node/13964724982,Tazemourte تزمورت,Tazemourte,تزمورت,douar / hameau,confirmé OSM,-4.866273,35.220538,,,,Q28884407
+node/13964724983,Issaadène السعوديين,Issaadène,السعوديين,douar / hameau,confirmé OSM,-4.8798339,35.1838011,,,,Q28884449
+node/13964724984,Sidi Haj Youssef,Sidi Haj Youssef,,douar / hameau,confirmé OSM,-4.996841,35.185189,,,,
+node/13964724985,Beni Bechar بني بشار,Beni Bechar,بني بشار,douar / hameau,confirmé OSM,-4.932031,35.17929,,,,Q28884433
+node/13964724986,Taourate el Mourabitine تاورات المرابطين,Taourate el Mourabitine,تاورات المرابطين,douar / hameau,confirmé OSM,-4.869422,35.174883,,,,Q28884438
+node/13964724988,Ghomara,Ghomara,,douar / hameau,confirmé OSM,-4.95,35.16,,,,
+node/13964724989,Agbalou,Agbalou,,douar / hameau,confirmé OSM,-4.9830556,35.1488121,,,,
+node/13964724990,Ikherfane إخيرفان,Ikherfane,إخيرفان,douar / hameau,confirmé OSM,-4.970266,35.142555,,,,
+node/13964735722,Tisgouénatane تيزكناتت,Tisgouénatane,تيزكناتت,douar / hameau,confirmé OSM,-4.868364,35.156273,,,,Q28884447
+node/13964735723,Azghare أزغار,Azghare,أزغار,douar / hameau,confirmé OSM,-4.897663,35.148893,,,,Q28884422
+node/13964735724,Sidi Ali ben Youssef,Sidi Ali ben Youssef,,douar / hameau,confirmé OSM,-4.872555,35.139927,,,,
+node/13964735725,Beni Oukta بني اأوكتة,Beni Oukta,بني اأوكتة,douar / hameau,confirmé OSM,-4.9205447,35.075854,,,,Q28884448
+node/13964735726,Taourate تاورات ننوتليغة,Taourate,تاورات ننوتليغة,douar / hameau,confirmé OSM,-4.925302,35.12282,,,,Q28884453
+node/13964735728,Sidi Haj Solimane,Sidi Haj Solimane,,douar / hameau,confirmé OSM,-4.891314,35.117671,,,,
+node/13964735729,Tafraoute تافروات,Tafraoute,تافروات,douar / hameau,confirmé OSM,-4.920862,35.114625,,,,Q28884426
+node/13964735730,Igouagouène,Igouagouène,,douar / hameau,confirmé OSM,-4.894021,35.110451,,,,
+node/13964735733,Tendret تندرت,Tendret,تندرت,douar / hameau,confirmé OSM,-4.854924,35.068573,,,,Q28884042
+node/13964735734,Sidi Ali Boumghaït,Sidi Ali Boumghaït,,douar / hameau,confirmé OSM,-4.853908,35.059549,,,,
+node/13964735735,Imoukkane امكان,Imoukkane,امكان,douar / hameau,confirmé OSM,-4.837817,35.05564,,,,Q28884041
+node/13964735737,Ijouaouine,Ijouaouine,,douar / hameau,confirmé OSM,-4.5377226,35.0579036,,,,
+node/13964735738,Sidi bou Zid,Sidi bou Zid,,douar / hameau,confirmé OSM,-4.67823,35.046064,,,,
+node/13964735739,Ihanachène إحناشن,Ihanachène,إحناشن,douar / hameau,confirmé OSM,-4.784059,35.04548,,,,
+node/13964735740,Talmast تالمست,Talmast,تالمست,douar / hameau,confirmé OSM,-4.66893,35.045326,,,,Q28883958
+node/13964735741,Beni Abdelaziz بني عبد العزيز,Beni Abdelaziz,بني عبد العزيز,douar / hameau,confirmé OSM,-4.7980745,35.0295657,,,,Q28902293
+node/13964735742,Sidi el Aouni,Sidi el Aouni,,douar / hameau,confirmé OSM,-4.830677,35.043908,,,,
+node/13964735743,Mehalla,Mehalla,,douar / hameau,confirmé OSM,-4.8974588,35.0303326,,,,
+node/13964735744,Helou,Helou,,douar / hameau,confirmé OSM,-4.864174,35.034287,,,,
+node/13964735745,Ès Sebt,Ès Sebt,,douar / hameau,confirmé OSM,-4.560492,35.029631,,,,
+node/13964735747,Tizoual تزوال,Tizoual,تزوال,douar / hameau,confirmé OSM,-4.757171,35.024588,,,,Q28883976
+node/13964735748,Sidi el Haj,Sidi el Haj,,douar / hameau,confirmé OSM,-4.776925,35.01738,,,,
+node/13964735749,Tamaïlt تمايلت,Tamaïlt,تمايلت,douar / hameau,confirmé OSM,-4.627294,35.010332,,,,Q28884127
+node/13964735750,Sidi bou Menjel,Sidi bou Menjel,,douar / hameau,confirmé OSM,-4.93,35.01,,,,
+node/13964735751,Beni Kassène بني قاسم,Beni Kassène,بني قاسم,douar / hameau,confirmé OSM,-4.6872424,35.0018146,,,,Q28902343
+node/13964735752,El Ke Adchar,El Ke Adchar,,douar / hameau,confirmé OSM,-4.63,35.0,,,,
+node/13964735753,Et Tnine,Et Tnine,,douar / hameau,confirmé OSM,-4.93,35.0,,,oui,
+node/13964735755,Ibouseritène,Ibouseritène,,douar / hameau,confirmé OSM,-4.65,35.0,,,,
+node/13964735756,Sidi Mokhti,Sidi Mokhti,,douar / hameau,confirmé OSM,-4.58,35.0,,,,
+node/13964735757,Sidi bou Hedid,Sidi bou Hedid,,douar / hameau,confirmé OSM,-4.91,34.98,,,,
+node/13964735758,Taferka تفركة,Taferka,تفركة,douar / hameau,confirmé OSM,-4.879665,34.976052,,,,Q28883914
+node/13964735759,Beni Khaled,Beni Khaled,,douar / hameau,confirmé OSM,-4.883333,34.966667,,,,
+node/13964735761,El Ouadiène,El Ouadiène,,douar / hameau,confirmé OSM,-4.83,34.96,,,,
+node/13964779346,Bou Jaad بوجعد,Bou Jaad,بوجعد,douar / hameau,confirmé OSM,-4.9794156,34.9632451,,,,Q28884147
+node/13964779347,Tiloutaf تلوتاف,Tiloutaf,تلوتاف,douar / hameau,confirmé OSM,-4.764521,34.921183,,,,Q28884166
+node/13964779348,El Kribès,El Kribès,,douar / hameau,confirmé OSM,-4.96,34.91,,,,
+node/13964779349,El Blate لبلاط,El Blate,لبلاط,douar / hameau,confirmé OSM,-4.985723,34.907829,,,,Q28884138
+node/13964779350,Ammate,Ammate,,douar / hameau,confirmé OSM,-4.95,34.9,,,,
+node/13964779351,Sidi Messaoud سيدي مسعود,Sidi Messaoud,سيدي مسعود,douar / hameau,confirmé OSM,-5.047361,34.889676,,,,
+node/13964779352,Sourrak السراق,Sourrak,السراق,douar / hameau,confirmé OSM,-5.055278,34.869383,,,,Q28883931
+node/13964779353,Taliouane تاليوان,Taliouane,تاليوان,douar / hameau,confirmé OSM,-5.009902,34.861075,,,oui,Q28903305
+node/13964779354,Arouatène,Arouatène,,douar / hameau,confirmé OSM,-4.98,34.86,,,,
+node/13964779356,Beni Ahmed,Beni Ahmed,بني احمد,douar / hameau,confirmé OSM,-4.998194,34.856454,,,,
+node/13964779357,Aqlala as Souflia اكلالة السفلى,Aqlala al Souflia,اكلالة السفلى,douar / hameau,confirmé OSM,-5.080098,34.851759,,,,Q28883924
+node/13964779358,Beni Khlifa بني خليفة,Beni Khlifa,,douar / hameau,confirmé OSM,-5.03,34.848436,,,,Q28884060
+node/13964779359,Talandaoud تلانداود,Talandaoud,تلانداود,douar / hameau,confirmé OSM,-5.065278,34.836255,,,,Q28904479
+node/13964779361,Mechinès مزيش,Mechinès,مزيش,douar / hameau,confirmé OSM,-4.99652,34.825539,,,,Q28884057
+node/13964779362,Taarkalou ترتكعلو,Taarkalou,ترتكعلو,douar / hameau,confirmé OSM,-5.078338,34.822572,,,,Q28883932
+node/13964779363,Taourar,Taourar,,douar / hameau,confirmé OSM,-5.000195,34.813421,,,,
+node/13964798855,Tajensa تجنزة,Tajensa,تجنزة,douar / hameau,confirmé OSM,-4.943119,35.07639,,,,
+node/13964798857,Agouil,Agouil,,douar / hameau,confirmé OSM,-4.93737,35.049248,,,,
+node/13964798860,Almaoudène الماوذن,Almaoudène,الماوذن,douar / hameau,confirmé OSM,-5.029414,34.979023,,,,Q28884247
+node/13964804244,Icherguitène إشركيتان,Icherguitène,إشركيتان,douar / hameau,confirmé OSM,-5.0642665,35.3889035,,,,Q28884611
+node/13964804245,Beni Mansour بني منصور,Beni Mansour,بني منصور,douar / hameau,confirmé OSM,-5.118185,35.389233,,,,Q28902414
+node/13964804248,Beni Ziate,Beni Ziate,,douar / hameau,confirmé OSM,-5.046859,35.3350603,,,,
+node/13964804249,Beni Zejjel,Beni Zejjel,,douar / hameau,confirmé OSM,-5.156619,35.306126,,,,
+node/13964804250,Ikhachinène إخشينن,Ikhachinène,إخشينن,douar / hameau,confirmé OSM,-5.062188,35.299611,,,,Q28884528
+node/13968134265,Sidi Malek,Sidi Malek,,douar / hameau,confirmé OSM,-5.214207,35.248116,,,,
+node/13968134266,Oued Farda,Oued Farda,,douar / hameau,confirmé OSM,-5.176412,35.237863,,,,
+node/13968134268,Oulad el Haj,Oulad el Haj,,douar / hameau,confirmé OSM,-5.162554,35.170561,,,,
+node/13968134269,El Kaoub القوب,El Kaoub,القوب,douar / hameau,confirmé OSM,-5.069584,35.060692,,,,Q28884225
+node/13968134270,Haouta,Haouta,,douar / hameau,confirmé OSM,-5.066473,35.043851,,,oui,
+node/13968134271,Oulad d'Ajoud,Oulad d'Ajoud,,douar / hameau,confirmé OSM,-5.201636,35.034771,,,,
+node/13968134273,Arouilane,Arouilane,,douar / hameau,confirmé OSM,-5.050261,34.986255,,,,
+node/13968134274,Machouigène,Machouigène,,douar / hameau,confirmé OSM,-5.182676,34.984594,,,,
+node/13968134275,Tamkout تماكوت,Tamkout,تماكوت,douar / hameau,confirmé OSM,-5.199023,34.959218,,,,Q28884330
+node/13968134276,Asoua,Asoua,,douar / hameau,confirmé OSM,-5.187587,34.954789,,,,
+node/13972886192,Tirinesse ترينس,Tirinesse,ترينس,douar / hameau,confirmé OSM,-5.1725228,35.323041,,,,Q28884563
+node/13972886195,Zaouia Sidi Ben Aïcha الزاوية,Zaouia Sidi Ben Aïcha,الزاوية,douar / hameau,confirmé OSM,-5.257616,35.201447,,,,Q35172958
+node/13975616222,Hajar Boufoul,Hajar Boufoul,,douar / hameau,confirmé OSM,-5.497137,35.228945,,,,
+node/13975616224,Jemaa Rahba,Jemaa Rahba,,douar / hameau,confirmé OSM,-5.4766151,35.2078815,,,,
+node/13975616228,Oulad ben Belal,Oulad ben Belal,,douar / hameau,confirmé OSM,-5.404402,35.181467,,,,
+node/13975616229,Aghram أغرام,Aghram,أغرام,douar / hameau,confirmé OSM,-5.430952,35.152948,,,oui,
+node/13975616231,El Kouaoura,El Kouaoura,,douar / hameau,confirmé OSM,-5.4065,35.151559,,,,
+node/13975616232,Azghar أزغار,Azghar,أزغار,douar / hameau,confirmé OSM,-5.470611,35.147442,,,,Q138235853
+node/13975616233,Beni Yamoune بن يمون,Beni Yamoune,بن يمون,douar / hameau,confirmé OSM,-5.482747,35.134971,,,,Q28884368
+node/13975616235,Beni Jebara,Beni Jebara,,douar / hameau,confirmé OSM,-5.384263,35.114744,,,,
+node/13975616236,Bouhadoum بوهادون,Bouhadoum,بوهادون,douar / hameau,confirmé OSM,-5.492645,35.109548,,,,Q28884370
+node/13975616237,Alam de Beni Jafène بين جافن,Alam de Beni Jafène,بين جافن,douar / hameau,confirmé OSM,-5.52706,35.104513,,,,Q28902923
+node/13975616238,El Kalaa القلعة,El Kalaa,القلعة,douar / hameau,confirmé OSM,-5.487783,35.097679,,,oui,Q28884372
+node/13975616239,Ez Zerkate زركات,Ez Zerkate,زركات,douar / hameau,confirmé OSM,-5.460087,35.094299,,,,Q28884376
+node/13975616240,Biata بياضة,Biata,بياضة,douar / hameau,confirmé OSM,-5.435652,35.082904,,,,Q28884382
+node/13975616241,El Harek الحارك,El Harek,الحارك,douar / hameau,confirmé OSM,-5.491824,35.081384,,,,Q28884371
+node/13975616243,Tenkraha تنكراهة,Tenkraha,تنكراهة,douar / hameau,confirmé OSM,-5.37833,35.048279,,,,Q28884340
+node/13980043460,Tanafelt تنفلت,Tanafelt,تنفلت,douar / hameau,confirmé OSM,-5.351748,35.118733,,,,Q28884280
+node/13980043461,Talaïta تلآيتا,Talaïta,تلآيتا,douar / hameau,confirmé OSM,-5.373489,35.107039,,,,Q28884273
+node/13980043462,Bel Garbou,Bel Garbou,,douar / hameau,confirmé OSM,-5.363299,35.099272,,,,
+node/13980043463,Drâa el Asef,Drâa el Asef,,douar / hameau,confirmé OSM,-5.369578,35.080518,,,,
+node/13980043465,Beni Ouallal بني ولال,Beni Ouallal,بني ولال,douar / hameau,confirmé OSM,-5.3479981,35.069286,,,,Q28884342
+node/13980043467,Taouinite توينت,Taouinite,توينت,douar / hameau,confirmé OSM,-5.326515,35.058243,,,,Q28884339
+node/13980043468,Beni Aachir بني عشير,Beni Aachir,بني عشير,douar / hameau,confirmé OSM,-5.295497,35.055251,,,,Q28884264
+node/13980043469,El Koubagha,El Koubagha,,douar / hameau,confirmé OSM,-5.290969,35.0398,,,,
+node/13980043470,Tadghout تدغوت,Tadghout,تدغوت,douar / hameau,confirmé OSM,-5.296427,35.022352,,,,Q28884331
+node/13980043471,Aghren Kadi أغرا نفاضي,Aghren Kadi,أغرا نفاضي,douar / hameau,confirmé OSM,-5.3249678,35.0166327,,,,Q28884335
+node/13980043472,Beni Haoulane بني حولان,Beni Haoulane,بني حولان,douar / hameau,confirmé OSM,-5.24912,35.005571,,,,Q28884201
+node/13980043473,Sidi Haloua,Sidi Haloua,,douar / hameau,confirmé OSM,-5.2601922,34.9894781,,,,
+node/13980043475,Sidi Mansour,Sidi Mansour,,douar / hameau,confirmé OSM,-5.266255,34.975993,,,,
+node/13980043478,Slib الصليب,Slib,الصليب,douar / hameau,confirmé OSM,-5.264789,34.953225,,,,Q28884316
+node/13980043481,Sidi Aïssa el Iazidi,Sidi Aïssa el Iazidi,,douar / hameau,confirmé OSM,-5.19306,34.941436,,,,
+node/13980043483,Aghram أغرام,Aghram,أغرام,douar / hameau,confirmé OSM,-5.202053,34.933128,,,oui,Q28884326
+node/13980043485,Beni Bérou بني برو,Beni Bérou,بني برو,douar / hameau,confirmé OSM,-5.172845,34.924851,,,,Q28884323
+node/13980043489,Amergou أمركو,Amergou,أمركو,douar / hameau,confirmé OSM,-5.173447,34.889263,,,,Q28884240
+node/13980043490,El Fahsiène الفحصيين,El Fahsiène,الفحصيين,douar / hameau,confirmé OSM,-5.171841,34.878294,,,,Q28884243
+node/13980043491,Tourarène تورارين,Tourarène,تورارين,douar / hameau,confirmé OSM,-5.188128,34.878093,,,,Q28884238
+node/13980043492,Maymounate مايمونات,Maymounate,مايمونات,douar / hameau,confirmé OSM,-5.1659998,34.8588082,,,,
+node/13980043494,Tafraout تفراوت,Tafraout,تفراوت,douar / hameau,confirmé OSM,-4.871343,34.845784,,,,Q28884178
+node/13980043495,Éoumissa,Éoumissa,,douar / hameau,confirmé OSM,-5.13582,34.842675,,,,
+node/13980043498,Aaousiène العوزيين,Aaousiène,العوزيين,douar / hameau,confirmé OSM,-5.132709,34.8067041,,,,Q28883940
+node/13980043500,Sidi Abdselam,Sidi Abdselam,,douar / hameau,confirmé OSM,-5.114817,34.802509,,,,
+node/13980046502,Ahloula اهلولة,Ahloula,اهلولة,douar / hameau,confirmé OSM,-5.124603,34.7911633,,,,Q28883943
+node/13980046505,Er Ramla الرملة,Er Ramla,الرملة,douar / hameau,confirmé OSM,-5.158695,34.790467,,,,Q28883951
+node/13981570853,Zademet ès Sefli زدمات السفلى,Zademet ès Sefli,زدمات السفلى,douar / hameau,confirmé OSM,-4.7189715,35.1319831,,,,Q28883981
+node/13987516342,Tafarka تفركا,Tafarka,تفركا,douar / hameau,confirmé OSM,-4.6964795,34.9994437,,,,Q28883963
+node/14139962177,زمورن,,زمورن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.093252,35.2287713,,,,Q28906680
+node/14140883297,Itnebrane اطنبران,Itnebrane,اطنبران,douar / hameau,confirmé OSM,-5.0672626,35.3940256,,,,Q28884618
+node/14140883299,زاوية العرب,,زاوية العرب,douar / hameau,confirmé OSM,-4.9181884,34.836021,,,,Q28884052
+node/14140883300,Additène اعدتين,Additène,اعدتين,douar / hameau,confirmé OSM,-4.6768899,35.10704,,,,Q28883979
+node/14140892230,بني برون,,بني برون,douar / hameau,confirmé OSM,-4.9927409,35.221291,,,oui,Q28884502
+node/14140892232,الميزال,,الميزال,douar / hameau,confirmé OSM,-5.1398375,34.8400115,,,,Q28883934
+node/14140892233,ايوماتن,,ايوماتن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7037234,34.9828306,,,,Q28883974
+node/14140892234,عين السيد,,عين السيد,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0309919,34.9561781,,,,Q28884252
+node/14140892236,Tala Mekrène تلامقران,Tala Mekrène,تلامقران,douar / hameau,confirmé OSM,-4.5888055,35.1558513,,,,Q28884069
+node/14140892237,إغموقن,,إغموقن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0416611,35.3697398,,,,Q28884592
+node/14140892239,El Kalaa القلعة,El Kalaa,القلعة,douar / hameau,confirmé OSM,-4.5241721,35.1569547,,,oui,Q28884090
+node/14140892240,احمداشن,,احمداشن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6751638,34.9658321,,,,Q28883964
+node/14140892241,El Khemis خميس امعوشة,El Khemis,خميس امعوشة,douar / hameau,confirmé OSM,-4.9011406,35.1671273,,,,Q28884425
+node/14140892242,بوروح,,بوروح,douar / hameau,confirmé OSM,-4.8915423,34.9869947,,,,Q28883909
+node/14140892244,تاوكيت,,تاوكيت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3258835,35.1499125,,,,Q28884288
+node/14140892245,بوليدة,,بوليدة,douar / hameau,confirmé OSM,-4.9594174,34.8620029,,,,Q28884046
+node/14140892246,الشدادين,,الشدادين,douar / hameau,confirmé OSM,-5.0525162,35.0520755,,,,Q28884224
+node/14140892247,Beni Aafara بني عفارة,Beni Aafara,بني عفارة,douar / hameau,confirmé OSM,-4.8739666,35.1974269,,,,Q28884436
+node/14140892248,Dar Ouanou داروانو,Dar Ouanou,داروانو,douar / hameau,confirmé OSM,-4.7933305,35.2272164,,,,Q28883863
+node/14140892249,أولاد ابراهيم,,أولاد ابراهيم,douar / hameau,confirmé OSM,-5.4526431,35.1861229,,,,Q28884356
+node/14140892250,القوابعة,,القوابعة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.325228,35.1449181,,,,Q28884265
+node/14140892251,القوب,,القوب,douar / hameau,confirmé OSM,-4.9777797,34.8266616,,,,Q28884055
+node/14140892252,Issouanatène إسوناتن,Issouanatène,إسوناتن,douar / hameau,confirmé OSM,-4.958622,35.2573573,,,,Q28884392
+node/14140892253,بني قعلوم العليا,,بني قعلوم العليا,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1417664,34.9189219,,,,Q28902347
+node/14140892255,جبل العسري,,جبل العسري,douar / hameau,confirmé OSM,-4.8598457,34.9033109,,,,Q28884174
+node/14140892256,تورارن,,تورارن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0763795,35.1357105,,,,Q28884496
+node/14140892259,تفراتن,,تفراتن,douar / hameau,confirmé OSM,-4.7292234,35.1607396,,,,Q28884010
+node/14140892261,لمزاعدة,,لمزاعدة,douar / hameau,confirmé OSM,-4.5450362,35.0464406,,,,Q28884106
+node/14140892262,إزناغن,,إزناغن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0332487,35.126888,,,,Q33831475
+node/14140892263,أيشكم,,أيشكم,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3873705,35.0659665,,,,Q28884353
+node/14140892265,Amgatlou امجاتلو,Amgatlou,امجاتلو,douar / hameau,confirmé OSM,-4.7558738,35.1286192,,,,Q28884008
+node/14140892266,امزدجيك,,امزدجيك,douar / hameau,confirmé OSM,-4.9958265,34.8814984,,,,Q28884134
+node/14140892267,اجوادن,,اجوادن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6096659,35.0316253,,,,Q28884105
+node/14140892269,بني يرزن,,بني يرزن,douar / hameau,confirmé OSM,-5.1867511,34.9618398,,,,Q28884329
+node/14140892270,El Kour القور,El Kour,القور,douar / hameau,confirmé OSM,-5.1722796,34.791212,,,,Q28883950
+node/14140892271,Azaghar ازغار,Azaghar,ازغار,douar / hameau,confirmé OSM,-4.70486,35.0718076,,,,Q28883967
+node/14140892272,بني اعمر,,بني اعمر,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0314794,34.9614194,,,,Q28884248
+node/14140892273,أدوار,,أدوار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0518531,34.8368123,,,oui,Q28892863
+node/14140892274,تلغامن,,تلغامن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6415663,35.1355851,,,,Q28884083
+node/14140892275,Ighezzaouine إغزاون,Ighezzaouine,إغزاون,douar / hameau,confirmé OSM,-5.0880716,35.3379894,,,,Q28884591
+node/14140892276,Boudrif بوظريف,,بوظريف,douar / hameau,confirmé OSM,-4.7603828,35.0077698,,,,Q28884030
+node/14140892277,امانزا,,امانزا,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6390842,35.1188652,,,,Q28884097
+node/14140892278,Iherouzène اهراوزن,Iherouzène,اهراوزن,douar / hameau,confirmé OSM,-4.7175868,35.0690841,,,,Q28883971
+node/14140893561,Aouna اونة,Aouna,اونة,douar / hameau,confirmé OSM,-5.1554812,34.8357898,,,,Q28883944
+node/14140893562,تاغلت,,تاغلت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7338719,34.9921999,,,,Q28883972
+node/14140893563,بيمام,,بيمام,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.051842,34.8214571,,,,Q28902920
+node/14140893564,أدوار,,أدوار,douar / hameau,confirmé OSM,-5.0501485,34.9115174,,,oui,Q28884153
+node/14140893566,Anarjile أنركيل,Anarjile,أنركيل,douar / hameau,confirmé OSM,-4.9923095,35.2022249,,,,Q28884505
+node/14140893567,الخلاصين,,الخلاصين,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3043802,34.9910726,,,,Q28884318
+node/14140893568,El Kouar لقوار,El Kouar,لقوار,douar / hameau,confirmé OSM,-4.6415698,35.1954188,,,,Q28884064
+node/14140893569,Imoussatène اموساتن,Imoussatène,اموساتن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6684351,35.0951465,,,,Q28883978
+node/14140893570,Talemsinte تلامسيت,Talemsinte,تلامسيت,douar / hameau,confirmé OSM,-4.9260922,35.1544005,,,,Q28884429
+node/14140893571,الخزانة,,الخزانة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.2581365,35.0999515,,,,Q28884200
+node/14140893572,Issemar Maadène اسمار معدن,Issemar Maadène,اسمار معدن,douar / hameau,confirmé OSM,-5.0658698,35.3835845,,,,Q28884610
+node/14140893573,Aloui علوي,Aloui,علوي,douar / hameau,confirmé OSM,-4.7821368,35.0400343,,,,Q28884026
+node/14140893574,ولاد اقراح,,ولاد اقراح,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0096115,34.8007848,,,,Q28884044
+node/14140893575,تزوكنان,,تزوكنان,douar / hameau,confirmé OSM,-5.0829242,35.0588825,,,,Q28884230
+node/14140893576,Ibettiouane إبطيون,Ibettiouane,إبطيون,douar / hameau,confirmé OSM,-4.9254667,35.110339,,,,Q28884452
+node/14140893577,انيمطن,,انيمطن,douar / hameau,confirmé OSM,-4.8918901,34.9732881,,,,Q28883910
+node/14140893579,Beni Zarouil بني زرويل,Beni Zarouil,بني زرويل,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3171581,35.0722968,,,,Q28902238
+node/14140893580,اسقيفة,,اسقيفة,douar / hameau,confirmé OSM,-4.9684602,34.8486785,,,,Q28884048
+node/14140893581,Tamayelte تمايلت,Tamayelte,تمايلت,douar / hameau,confirmé OSM,-4.878009,35.247838,,,,Q28884405
+node/14140893583,Icharratène اشراطن,Icharratène,اشراطن,douar / hameau,confirmé OSM,-4.7835937,35.1775487,,,,Q28883873
+node/14140893586,Jamaat el Kabour جامع القبور,Jamaat el Kabour,جامع القبور,douar / hameau,confirmé OSM,-5.015007,35.2500182,,,,Q28884545
+node/14140893587,Aarabène إعرابن,Aarabène,إعرابن,douar / hameau,confirmé OSM,-4.8723767,35.2924409,,,,Q28884404
+node/14140893588,Tazemmourt تزمورت,Tazemmourt,تزمورت,douar / hameau,confirmé OSM,-4.7352714,35.1193948,,,,Q28883983
+node/14140893590,ازكارن,,ازكارن,douar / hameau,confirmé OSM,-4.7521824,34.967851,,,,Q28884181
+node/14140893592,Tajaïelt تجايلت,Tajaïelt,تجايلت,douar / hameau,confirmé OSM,-4.9602236,35.0779752,,,,Q28884462
+node/14140893594,ادجيت,,ادجيت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9472809,35.2989649,,,,Q28884415
+node/14140893595,Iayadène اعيادن,Iayadène,اعيادن,douar / hameau,confirmé OSM,-4.8373698,35.107637,,,,Q28884000
+node/14140893596,مواس,,مواس,douar / hameau,confirmé OSM,-4.9934816,34.8892455,,,,Q28884133
+node/14140893597,Zaouia الزاوية,Zaouia,الزاوية,douar / hameau,confirmé OSM,-4.5538902,35.0719532,,,oui,Q28884107
+node/14140893598,Ikhelladine إخلادن,Ikhelladine,إخلادن,douar / hameau,confirmé OSM,-4.9817405,35.1000759,,,,Q28884469
+node/14140893599,سيدي يخلف,,سيدي يخلف,douar / hameau,confirmé OSM,-5.2726531,34.9908147,,,,Q28884312
+node/14140893600,ايرسيف,,ايرسيف,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1625222,34.8164294,,,,Q28883945
+node/14140893968,شاب,,شاب,douar / hameau,confirmé OSM,-4.9918089,34.9867094,,,,Q28883898
+node/14140893970,تاوية,,تاوية,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3246768,35.1404395,,,,Q28903514
+node/14140893971,كيكت,,كيكت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0110272,34.8144061,,,oui,Q28908297
+node/14140893972,أوغلان,,أوغلان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.2494175,35.0945065,,,,Q28884229
+node/14140893973,بني انصار,,بني انصار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9439007,35.1950441,,,,Q28884445
+node/14140893976,Chakoura الشكورة,Chakoura,الشكورة,douar / hameau,confirmé OSM,-5.3762091,35.1769497,,,,Q28884294
+node/14140893977,الريحانة,,الريحانة,douar / hameau,confirmé OSM,-4.9654384,34.8815835,,,,Q28884062
+node/14140893978,نزعرو,,نزعرو,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9491535,35.3061218,,,,Q28884397
+node/14140893979,بني قعلوم السفلى,,بني قعلوم السفلى,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.143947,34.9121626,,,,Q28902346
+node/14140893980,امراجن,,امراجن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7642023,35.1958138,,,,Q28883874
+node/14140893982,Taourate تورات,Taourate,تورات,douar / hameau,confirmé OSM,-4.9655532,35.1129108,,,,Q28884474
+node/14140893983,بني برون,,بني برون,douar / hameau,confirmé OSM,-5.0268864,35.2501979,,,oui,Q28902132
+node/14140893984,Anaraye أنارى,Anaraye,أنارى,douar / hameau,confirmé OSM,-4.9078224,35.251217,,,,Q28884400
+node/14140893985,Tala Hassan el Foki تلا حسن العليا,Tala Hassan el Foki,تلا حسن العليا,douar / hameau,confirmé OSM,-4.7133122,35.1081706,,,,Q28883987
+node/14140893986,أمطراس,,أمطراس,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1906179,35.200215,,,,Q28884556
+node/14140893987,Taghmar تاكمي,Taghmar,تاكمي,douar / hameau,confirmé OSM,-4.5410084,35.0691969,,,,Q28884109
+node/14140893988,لبان,,لبان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.034438,35.1245469,,,,Q28884488
+node/14140893989,بحريون,,بحريون,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.4003478,35.0495103,,,,Q28884344
+node/14140893990,Taourate تاورات,Taourate,تاورات,douar / hameau,confirmé OSM,-5.1453736,34.7830235,,,,Q28883948
+node/14140893991,اعمران,,اعمران,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.701625,35.171313,,,,Q28884013
+node/14140893992,اسمساد,,اسمساد,douar / hameau,confirmé OSM,-5.0059353,34.8758445,,,,Q28884135
+node/14140893993,Ighechane اخشعين,Ighechane,اخشعين,douar / hameau,confirmé OSM,-4.5149879,35.0551109,,,,Q28884122
+node/14140893995,بوليت,,بوليت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.2129946,34.9205428,,,,Q28884325
+node/14140893996,Achtoumballa اشتبلة,Achtoumballa,اشتبلة,douar / hameau,confirmé OSM,-5.140314,34.8136032,,,,Q28883941
+node/14140893997,باب المديق,,باب المديق,douar / hameau,confirmé OSM,-4.7237406,34.9937024,,,,Q28883952
+node/14140894175,الميزان,,الميزان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9459523,35.2077376,,,,Q28884432
+node/14140894177,الحومار,,الحومار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5234845,35.1697563,,,,Q28884380
+node/14140894178,الحرامي,,الحرامي,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3245169,35.1346978,,,,Q28884276
+node/14140894179,زاوية السوق,,زاوية السوق,douar / hameau,confirmé OSM,-5.0525399,35.2792612,,,,Q28884534
+node/14140894180,Inoualine إنوالن,Inoualine,إنوالن,douar / hameau,confirmé OSM,-4.9533599,35.2652935,,,,Q28884399
+node/14140894181,زيزان,,زيزان,douar / hameau,confirmé OSM,-4.7053295,35.1896453,,,,Q28884011
+node/14140894182,Ihannachène احناشن,Ihannachène,احناشن,douar / hameau,confirmé OSM,-4.7224831,35.1955898,,,,Q28883883
+node/14140894183,بوخلف,,بوخلف,douar / hameau,confirmé OSM,-4.7797698,34.913857,,,,Q28884165
+node/14140894184,تلاودمان,,تلاودمان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0754119,35.127883,,,,Q28884492
+node/14140894185,زاوية مولاي ادريس,,زاوية مولاي ادريس,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3872059,35.0564514,,,,Q28884352
+node/14140894188,تازة,,تازة,douar / hameau,confirmé OSM,-5.0096636,34.9242678,,,oui,Q28884145
+node/14140894189,بني عمران,,بني عمران,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6113934,35.0212388,,,,Q28884129
+node/14140894190,إمولة,,إمولة,douar / hameau,confirmé OSM,-4.9995744,35.1902192,,,,Q28884486
+node/14140894191,تزرة,,تزرة,douar / hameau,confirmé OSM,-5.2038417,34.9465932,,,,Q28884328
+node/14140894192,Berriate بريات,Berriate,بريات,douar / hameau,confirmé OSM,-5.1174494,34.8322157,,,,Q28883936
+node/14140894193,Tinouayène تنواين,Tinouayène,تنواين,douar / hameau,confirmé OSM,-4.6532751,35.075559,,,,Q28883960
+node/14140894194,تلانداود السفلى,,تلانداود السفلى,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0525364,34.8336576,,,,Q28883929
+node/14140894195,القلعة,,القلعة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0674863,34.9127958,,,oui,Q28884155
+node/14140894196,Igouafalène اجفالين,Igouafalène,اجفالين,douar / hameau,confirmé OSM,-4.607369,35.0664887,,,,Q28884103
+node/14140894199,تلازمور,,تلازمور,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0355245,34.8208417,,,,Q28904469
+node/14140894200,Isras اسراس,Isras,اسراس,douar / hameau,confirmé OSM,-4.7367885,35.0644648,,,,Q28883969
+node/14140897524,مواسيف,,مواسيف,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7821781,34.8813274,,,,Q28884156
+node/14140897525,تزمورت,,تزمورت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0738428,35.1154009,,,,Q28884472
+node/14140897526,Beni Jella بني جلا,Beni Jella,بني جلا,douar / hameau,confirmé OSM,-5.0101777,35.336266,,,,Q28902184
+node/14140897527,أوراكت,,أوراكت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9472226,35.288483,,,,Q28884412
+node/14140897528,Tala Hassan ès Sefli تلا حسن السفلى,Tala Hassan ès Sefli,تلا حسن السفلى,douar / hameau,confirmé OSM,-4.7009783,35.1079933,,,,Q28883986
+node/14140897531,تاكيت,,تاكيت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0732345,35.1232189,,,,Q28884495
+node/14140897533,طهاوشة,,طهاوشة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1580602,34.8250652,,,,Q28883946
+node/14140897534,اقراوشن,,اقراوشن,douar / hameau,confirmé OSM,-4.7260824,35.1535597,,,,Q28884004
+node/14140897535,بوغيات,,بوغيات,douar / hameau,confirmé OSM,-5.0207773,34.9112145,,,,Q28884142
+node/14140897536,اعكوكين,,اعكوكين,douar / hameau,confirmé OSM,-4.5144794,35.0597936,,,,Q28884121
+node/14140897537,بوهدون,,بوهدون,douar / hameau,confirmé OSM,-5.00775,35.1910968,,,,Q28884491
+node/14140897539,اشتيوان,,اشتيوان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1625467,34.8205824,,,,Q28898021
+node/14140897540,بوخالد,,بوخالد,douar / hameau,confirmé OSM,-4.6968565,35.003192,,,,Q28883965
+node/14140897541,تمسلان,,تمسلان,douar / hameau,confirmé OSM,-5.0509075,35.0071025,,,,Q28884259
+node/14140897543,El Karn يكرن,El Karn,يكرن,douar / hameau,confirmé OSM,-4.6056593,35.1765997,,,,Q28910152
+node/14140897545,أغلفاين,,أغلفاين,douar / hameau,confirmé OSM,-5.0030026,35.2214997,,,,Q28884501
+node/14140897546,Tiferouane تفروان,Tiferouane,تفروان,douar / hameau,confirmé OSM,-4.8021949,35.041654,,,,Q28884025
+node/14140897547,ازمورت,,ازمورت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.5986593,35.0135583,,,,Q28897920
+node/14140897548,اكينا,,اكينا,douar / hameau,confirmé OSM,-4.6301378,35.0612948,,,,Q28883959
+node/14140897549,Taghzout Nouar تغزوت النوار,Taghzout Nouar,تغزوت النوار,douar / hameau,confirmé OSM,-4.8977182,35.1011836,,,,Q28884443
+node/14140897550,تلوان,,تلوان,douar / hameau,confirmé OSM,-4.8653596,34.9779539,,,,Q28883916
+node/14140897553,تسكالة,,تسكالة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0176253,34.8486876,,,,Q28884056
+node/14140897554,إعدان,,إعدان,douar / hameau,confirmé OSM,-5.0670058,35.065195,,,,Q28884226
+node/14140897556,اجحيون,,اجحيون,douar / hameau,confirmé OSM,-4.8874345,34.9843051,,,,Q28883911
+node/14140897557,بني بوحمار,,بني بوحمار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5146595,35.2061144,,,,Q28884383
+node/14140897558,بني كمانو,,بني كمانو,douar / hameau,confirmé OSM,-5.3149302,35.0923181,,,,Q28884277
+node/14140897559,اشتيتمة,,اشتيتمة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0098764,34.8052781,,,,Q28884063
+node/14140897560,Taza تازة,Taza,تازة,douar / hameau,confirmé OSM,-4.9365907,35.2647869,,,oui,Q28884389
+node/14140897561,تارية,,تارية,douar / hameau,confirmé OSM,-5.1490466,34.9360323,,,,Q28884235
+node/14140897562,انسقول,,انسقول,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7985567,35.1780455,,,,Q28883875
+node/14140897566,Izaouine أيزيون,,أيزيون,douar / hameau,confirmé OSM,-4.9050532,35.2672168,,,,Q28884406
+node/14140897568,عبسون,,عبسون,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7983018,35.1711237,,,,Q28883889
+node/14140897569,ابوحمار,,ابوحمار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7834298,34.8875374,,,,Q28897610
+node/14140897571,Tighidouane تغدوين,Tighidouane,تغدوين,douar / hameau,confirmé OSM,-4.9756947,35.1866302,,,,Q28884507
+node/14140912001,Taounate تاونات,Taounate,تاونات,douar / hameau,confirmé OSM,-4.6565691,35.0674139,,,oui,Q28883961
+node/14140912002,تاية,,تاية,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0505095,34.8118717,,,,Q28883925
+node/14140912004,ابراجن,,ابراجن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.5930311,35.0255985,,,,Q28884119
+node/14140912005,أسمران,,أسمران,douar / hameau,confirmé OSM,-4.9885168,35.1850146,,,,Q28884489
+node/14140912006,الزورق,,الزورق,douar / hameau,confirmé OSM,-5.1753345,34.9373003,,,,Q28884322
+node/14140912007,مرقد قدور,,مرقد قدور,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6210594,35.1372356,,,,Q28884084
+node/14140912008,Amezaourou امزاورو,Amezaourou,امزاورو,douar / hameau,confirmé OSM,-4.6516116,35.0864769,,,oui,Q28883962
+node/14140912009,ترزات,,ترزات,douar / hameau,confirmé OSM,-4.8646388,35.1290674,,,,Q28884446
+node/14140912103,دأرا قوباع,,دأرا قوباع,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5117698,35.2167649,,,,Q28884381
+node/14140912104,بترانت,,بترانت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3236645,35.1224424,,,,Q28884291
+node/14140912105,ايبران,,ايبران,douar / hameau,confirmé OSM,-4.9959363,34.8406396,,,,Q28884045
+node/14140912107,El Medina المدينة,El Medina,المدينة,douar / hameau,confirmé OSM,-4.9367991,35.1189543,,,,Q28884451
+node/14140912112,Ilounta إلونتا,Ilounta,إلونتا,douar / hameau,confirmé OSM,-4.9445974,35.278406,,,,Q28884395
+node/14140912113,Zammana زمانة,Zammana,زمانة,douar / hameau,confirmé OSM,-4.6800137,35.2010534,,,,Q28884016
+node/14140912114,احدار,,احدار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7960515,35.163707,,,,Q28883884
+node/14140912115,بني انبات,,بني انبات,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.779776,34.8742351,,,,Q28902124
+node/14140912116,Askak زقاق,Askak,زقاق,douar / hameau,confirmé OSM,-4.5668107,35.0041764,,,,Q28884113
+node/14140912117,تلاتغرط,,تلاتغرط,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0763494,35.1312044,,,,Q28884508
+node/14140912119,Akoursif أجرسيف,Akoursif,أجرسيف,douar / hameau,confirmé OSM,-4.9622415,35.2750006,,,,Q28884398
+node/14140912121,تاركيست,,تاركيست,douar / hameau,confirmé OSM,-5.0033247,34.9486315,,,,Q28884150
+node/14140912122,ارزي,,ارزي,douar / hameau,confirmé OSM,-4.6380045,34.9753299,,,,Q28884126
+node/14140912123,Ileggane,Ileggane,إلوكان,douar / hameau,confirmé OSM,-4.9857383,35.1928088,,,,Q28884506
+node/14140912124,تيجوت,,تيجوت,douar / hameau,confirmé OSM,-5.2762542,34.9626221,,,,Q28884315
+node/14140912125,Bazzate بازت,Bazzate,بازت,douar / hameau,confirmé OSM,-5.1144577,34.8269921,,,,Q28883935
+node/14140912126,تمازين,,تمازين,douar / hameau,confirmé OSM,-4.7143844,34.9971906,,,,Q28883953
+node/14140912127,تلانداود العليا,,تلانداود العليا,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.053648,34.8259755,,,,Q28883930
+node/14140912128,المويدة,,المويدة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0676231,34.9011683,,,,Q28884151
+node/14140912129,Aghbal اغبال,Aghbal,اغبال,douar / hameau,confirmé OSM,-4.5167618,35.0404354,,,,Q28884118
+node/14140912130,أسراس,,أسراس,douar / hameau,confirmé OSM,-5.0052312,35.18114,,,,Q28884487
+node/14140912131,أيوسف,,أيوسف,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1975225,34.9788102,,,,Q28884327
+node/14140912132,صادق,,صادق,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6216638,35.1255107,,,,Q28884094
+node/14140912133,Anked عنقود,Anked,عنقود,douar / hameau,confirmé OSM,-4.71609,35.0850051,,,,Q28883968
+node/14140912134,العراب,,العراب,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0299047,34.971314,,,,Q28884250
+node/14140912136,Taourirt تاوريرت,Taourirt,تاوريرت,douar / hameau,confirmé OSM,-4.5281948,35.1691219,,,,Q28884077
+node/14140912139,زاوية الحراش,,زاوية الحراش,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0117271,34.8189082,,,,Q28884061
+node/14140912140,Afarkoud افركود,Afarkoud,افركود,douar / hameau,confirmé OSM,-4.692861,35.0223545,,,,Q28883956
+node/14140912141,إنوكزان,,إنوكزان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9447278,35.2029709,,,,Q28884444
+node/14140912143,شنتوف,,شنتوف,douar / hameau,confirmé OSM,-5.4896526,35.1378962,,,,Q28884367
+node/14140912144,كيركير,,كيركير,douar / hameau,confirmé OSM,-5.3014803,35.0691916,,,,Q28884261
+node/14140912145,ايدي,,ايدي,douar / hameau,confirmé OSM,-4.9205672,34.8434932,,,,Q28884051
+node/14140912146,صدقيين,,صدقيين,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3867975,35.0530202,,,,Q28884345
+node/14140912147,تلازمور النخلة,,تلازمور النخلة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0244191,34.8113806,,,,Q28883947
+node/14140912148,اشطاب,,اشطاب,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6961845,35.1454014,,,,Q28884014
+node/14140912149,بونون,,بونون,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0689903,34.9099087,,,,Q28884154
+node/14140912150,النبيات,,النبيات,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6121968,35.0259636,,,,Q28884110
+node/14140912151,درمانت,,درمانت,douar / hameau,confirmé OSM,-5.0196151,35.0945145,,,,Q28884466
+node/14140912152,غسنوس,,غسنوس,douar / hameau,confirmé OSM,-5.2129216,34.9138406,,,,Q28884324
+node/14140912153,Oulad Slimane,Oulad Slimane,أولاد سليمان,douar / hameau,confirmé OSM,-5.127834,34.8172094,,,,Q28883938
+node/14140912154,بونغاع,,بونغاع,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7344207,34.9964471,,,,Q28883977
+node/14140912155,بوشيبة,,بوشيبة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0534073,34.8298547,,,,Q28883921
+node/14140912158,الزاوية الفوقية,,الزاوية الفوقية,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0353518,35.1356622,,,,Q28884482
+node/14140912159,الدرادرة,,الدرادرة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.2640075,34.9782954,,,,Q28884319
+node/14140912160,لعزيب,,لعزيب,douar / hameau,confirmé OSM,-4.6778315,35.1761438,,,,Q28884065
+node/14140912162,Talaminna تلامنة,Talaminna,تلامنة,douar / hameau,confirmé OSM,-4.9176524,35.1378166,,,,Q28884424
+node/14140912163,يوغيت,,يوغيت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9999396,35.0367962,,,,Q28883900
+node/14140912165,Afernou افرنكو,Afernou,افرنكو,douar / hameau,confirmé OSM,-4.7929146,35.077636,,,,Q28884021
+node/14140912166,تيمارت,,تيمارت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0163238,34.8440921,,,,Q28884047
+node/14140912167,تلا خالد,,تلا خالد,douar / hameau,confirmé OSM,-5.0786585,35.0413003,,,,Q28884220
+node/14140912168,Dar Majjo دار ماجو,Dar Majjo,دار ماجو,douar / hameau,confirmé OSM,-4.9160271,35.1425734,,,,Q28884428
+node/14140912169,المدينة,,المدينة,douar / hameau,confirmé OSM,-4.8858017,34.9883912,,,,Q28883912
+node/14140912170,بوجومار,,بوجومار,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5252033,35.1864001,,,,Q28884373
+node/14140912171,بني يفتن,,بني يفتن,douar / hameau,confirmé OSM,-5.2959737,35.0635869,,,,Q28884263
+node/14140912172,اسكيكت,,اسكيكت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0179399,34.833749,,,,Q28884059
+node/14140912173,Taghdaouella تغدولة,Taghdaouella,تغدولة,douar / hameau,confirmé OSM,-4.8996219,35.2414397,,,,Q28884401
+node/14140912174,أدارن,,أدارن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9496672,35.2139405,,,,Q28884423
+node/14140912175,ارغار حيون,,ارغار حيون,douar / hameau,confirmé OSM,-4.7466459,35.1933138,,,,Q28883885
+node/14140912176,تقصبوت,,تقصبوت,douar / hameau,confirmé OSM,-4.8364839,34.8513424,,,,Q28884180
+node/14140912177,أهلالش,,أهلالش,douar / hameau,confirmé OSM,-5.3903539,35.0951449,,,,Q28884269
+node/14140912178,Imazerdane إمزردن,Imazerdane,إمزردن,douar / hameau,confirmé OSM,-5.0212552,35.2590556,,,,Q28884536
+node/14140912179,Faliz فاليز,Faliz,فاليز,douar / hameau,confirmé OSM,-4.90085,35.2129865,,,,Q28884410
+node/14140912180,Tiounatène توناتين,Tiounatène,توناتين,douar / hameau,confirmé OSM,-4.7744869,35.1218638,,,,Q28883996
+node/14140912182,اصفارن,,اصفارن,douar / hameau,confirmé OSM,-4.7847951,34.9315615,,,,Q28884167
+node/14140912183,Tissoudal تسودال,Tissoudal,تسودال,douar / hameau,confirmé OSM,-4.5777064,35.0714661,,,,Q28884102
+node/14140912184,تغراوكت,,تغراوكت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0566514,35.1280978,,,,Q28884485
+node/14140912185,سوق الأحد,,سوق الأحد,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3870876,35.0620013,,,,Q28906855
+node/14140912186,تلازمور بوشيخ,,تلازمور بوشيخ,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0289597,34.8167671,,,,Q28883949
+node/14140912187,Aounane اونان,Aounane,اونان,douar / hameau,confirmé OSM,-4.7629582,35.1266518,,,,Q28883997
+node/14140912188,كيكت,,كيكت,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0675907,34.9059829,,,oui,Q28908298
+node/14140912189,الوكات,,الوكات,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.5922799,35.0204596,,,,Q28884125
+node/14140912191,لمناصرة,,لمناصرة,douar / hameau,confirmé OSM,-5.2451054,34.9512039,,,,Q28884321
+node/14140912201,العزايب,,العزايب,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0314202,34.9662837,,,,Q28884245
+node/14140912203,Tibarranine تبرانين,Tibarranine,تبرانين,douar / hameau,confirmé OSM,-4.588865,35.1717135,,,,Q28884068
+node/14140912206,Ihaddouchène احدوشن,Ihaddouchène,احدوشن,douar / hameau,confirmé OSM,-4.5754148,35.1172811,,,,Q28884085
+node/14140912207,اغبالو,,اغبالو,douar / hameau,confirmé OSM,-4.7446466,35.0204865,,,,Q28883973
+node/14140912208,إشريبن,,إشريبن,douar / hameau,confirmé OSM,-4.9331365,35.1239009,,,,Q28884454
+node/14140912209,بني يبتة,,بني يبتة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9964911,35.0311494,,,,Q28883907
+node/14140912211,لبعابعة,,لبعابعة,douar / hameau,confirmé OSM,-5.383992,35.0969361,,,,Q28884270
+node/14140912212,ازروط,,ازروط,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0110992,34.8264445,,,,Q28884049
+node/14140912214,Animate أنيماط,Animate,أنيماط,douar / hameau,confirmé OSM,-4.9409959,35.0959041,,,,Q28884450
+node/14140912215,بني سجود,,بني سجود,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7645803,35.1906377,,,,Q28902252
+node/14140912216,المير,,المير,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5112436,35.2212788,,,,Q28884375
+node/14140912217,ألكتان,,ألكتان,douar / hameau,confirmé OSM,-5.3614611,35.1405015,,,,Q28884287
+node/14140912218,اغبار,,اغبار,douar / hameau,confirmé OSM,-4.951828,34.848463,,,,Q28884050
+node/14140912219,Ichendirène إشنديرن,Ichendirène,إشنديرن,douar / hameau,confirmé OSM,-4.9333727,35.278767,,,,Q28884394
+node/14140912220,الضرائب,,الضرائب,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.1420703,34.9234714,,,,Q28884242
+node/14140912221,Ikourad اكوارد,Ikourad,اكوارد,douar / hameau,confirmé OSM,-4.7936015,35.168158,,,,Q28883877
+node/14140912222,Boussemaa بوصمعة,Boussemaa,بوصمعة,douar / hameau,confirmé OSM,-4.7640219,34.8758516,,,,Q28884168
+node/14140912223,Talmate تلمات,Talmate,تلمات,douar / hameau,confirmé OSM,-4.9557788,35.084811,,,,Q28884463
+node/14140912302,القلعة,,القلعة,douar / hameau,confirmé OSM,-4.7987627,35.2377888,,,oui,Q28884417
+node/14140912303,Taoussat تاوصالت,Taoussat,تاوصالت,douar / hameau,confirmé OSM,-4.690831,35.1949323,,,,Q28884012
+node/14140912304,زاوية سيدي يوسف,,زاوية سيدي يوسف,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0719969,34.9192424,,,,Q28884140
+node/14140912307,أكرباون,,أكرباون,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.3875274,35.0585505,,,,Q28884347
+node/14140912308,Boucheïkh لحماديين بوشيخ,Boucheïkh,لحماديين بوشيخ,douar / hameau,confirmé OSM,-5.1553372,34.8117941,,,,Q28883942
+node/14140912310,تلاوليلي,,تلاوليلي,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0509119,34.8163875,,,,Q28883928
+node/14140912311,الزمامرة,,الزمامرة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0680632,34.8928379,,,,Q28884152
+node/14140912312,اجلستين,,اجلستين,douar / hameau,confirmé OSM,-4.59452,35.0307071,,,,Q28884120
+node/14140912314,بني لغايم,,بني لغايم,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.2757681,34.978032,,,,Q28884309
+node/14140912316,Astouf استوف,Astouf,استوف,douar / hameau,confirmé OSM,-4.7195993,35.0001081,,,,Q28883955
+node/14140912317,البرقوق,,البرقوق,douar / hameau,confirmé OSM,-5.0379062,34.9842469,,,,Q28884246
+node/14140912320,Doukchine دوكشن,Doukchine,دوكشن,douar / hameau,confirmé OSM,-5.0900061,35.3231531,,,,Q28884597
+node/14140912322,Ighnighène اخنيخن,Ighnighène,اخنيخن,douar / hameau,confirmé OSM,-4.5343088,35.0990717,,,,Q28884098
+node/14140912323,احجامن,,احجامن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7335695,35.0029618,,,,Q28883980
+node/14140912324,Itelhatine إطلحاتن,Itelhatine,إطلحاتن,douar / hameau,confirmé OSM,-4.9332395,35.1516883,,,,Q28884430
+node/14140912325,بورخة,,بورخة,douar / hameau,confirmé OSM,-4.8772327,34.9860349,,,,Q28883913
+node/14140912326,أكلا,,أكلا,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0917825,35.237896,,,,Q28884580
+node/14140912327,لمرابطش,,لمرابطش,douar / hameau,confirmé OSM,-5.3923535,35.090115,,,,Q28884268
+node/14140912328,بني لاوة,,بني لاوة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0110787,34.8228503,,,,Q28902364
+node/14140912329,الماتن,,الماتن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.154021,35.0552958,,,,Q28884214
+node/14140912330,Aounayène أوناين,Aounayène,أوناين,douar / hameau,confirmé OSM,-4.903975,35.1618421,,,,Q28884427
+node/14140912331,Boulid بوليد,Boulid,بوليد,douar / hameau,confirmé OSM,-4.778754,35.1567763,,,,Q28883891
+node/14140912332,أقيرى,,أقيرى,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.5251005,35.1923178,,,,Q28884364
+node/14140912333,Cardad الكورداد,Cardad,الكورداد,douar / hameau,confirmé OSM,-5.3717782,35.1799176,,,,Q28884293
+node/14140912336,التيالين,,التيالين,douar / hameau,confirmé OSM,-5.1518128,34.8834772,,,,Q28884241
+node/14140912338,داروتان,,داروتان,douar / hameau,confirmé OSM,-4.813466,34.9136015,,,,Q28884170
+node/14140912339,تسراني,,تسراني,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0575463,35.1317787,,,,Q28884504
+node/14140912340,Agoulal أجولال,Agoulal,أجولال,douar / hameau,confirmé OSM,-5.0254175,35.2608865,,,,Q28884537
+node/14140912343,زريفان,,زريفان,douar / hameau,confirmé OSM,-5.0177324,34.9035634,,,,Q28884141
+node/14140912344,لمكسرة,,لمكسرة,douar / hameau,confirmé OSM,-4.5513634,34.9766352,,,,Q28884117
+node/14140912345,إسقيفن,,إسقيفن,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0400495,35.1470518,,,,Q28884483
+node/14140912346,المنوة,,المنوة,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.400091,35.0528511,,,,Q28884348
+node/14140912347,تافزة,,تافزة,douar / hameau,confirmé OSM,-5.1499767,34.7874285,,,,Q28883933
+node/14140912348,امانوزلف,,امانوزلف,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.6964046,35.1486023,,,,Q28884015
+node/14140912349,امعلا,,امعلا,douar / hameau,confirmé OSM,-4.9884391,34.9564938,,,,Q28884149
+node/14140912350,اجرسيف,,اجرسيف,douar / hameau,confirmé OSM,-4.6340986,34.9930517,,,,Q28884124
+node/14140912501,Imarsboutène إمرسوتان,Imarsboutène,إمرسوتان,douar / hameau,confirmé OSM,-5.0589047,35.386263,,,,Q28884616
+node/14140912502,Aabaïdine اعبايدن,Aabaïdine,اعبايدن,douar / hameau,confirmé OSM,-4.9668403,35.0738518,,,,Q28884461
+node/14140912503,Jarmoune جرمون,Jarmoune,جرمون,douar / hameau,confirmé OSM,-4.7748327,35.0103815,,,,Q28884032
+node/14140912504,Amezaourou امزاورو,Amezaourou,امزاورو,douar / hameau,confirmé OSM,-4.5555448,35.1058224,,,oui,Q28884087
+node/14140912505,اخدج,,اخدج,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.7026093,34.9927961,,,,Q28883975
+node/14140912507,تلاموسى,,تلاموسى,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-4.9970398,35.0248199,,,,Q28883915
+node/14140912508,اكزينك,,اكزينك,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0425453,35.3656607,,,,Q28884607
+node/14140912509,تازة,,تازة,douar / hameau,confirmé OSM,-5.2880719,35.0393986,,,oui,Q28884266
+node/14140912510,تاليوان,,تاليوان,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0104402,34.810756,,,,Q28884058
+node/14140912515,أعوتمانين,,أعوتمانين,douar / hameau,confirmé OSM,-5.3701548,35.1764097,,,,Q28884292
+node/14140912516,ارواصلين,,ارواصلين,douar / hameau,position inconnue (UNKNOWN_REAL_LOCATION),-5.0166683,34.8383017,,,,Q28884043
+node/14140912517,Tararte تاررت,Tararte,تاررت,douar / hameau,confirmé OSM,-4.8076285,35.2465703,,,,Q28884419
+node/14182650178,Talaoujahoume تلامحمد,Talaoujahoume,تلامحمد,douar / hameau,confirmé OSM,-4.7721865,35.1467227,,,oui,Q28884006
+node/14243715643,Tafza تافزة,Tafza,تافزة,douar / hameau,confirmé OSM,-5.1070118,34.845367,,,,
+node/14243771930,Mizal,Mizal,,douar / hameau,confirmé OSM,-5.121174,34.8459306,,,,
+node/14252004932,Tikamène,Tikamène,,douar / hameau,confirmé OSM,-4.6763135,35.1504422,,,,
+node/14255824639,Tamakrisse,Tamakrisse,,douar / hameau,confirmé OSM,-5.0137998,35.259427,,,,
+node/14264628838,Ililane,Ililane,,douar / hameau,confirmé OSM,-4.9244501,35.1726859,,,,

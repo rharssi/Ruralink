@@ -1,0 +1,14 @@
+type,nom,altitude_m,longitude,latitude,douar_le_plus_proche,distance_km
+Sommet,Jebel Lakraa,2159.0,-5.14685,35.13222,Imesseritène,3.65
+Sommet,Jebel Tisouka,2118.0,-5.21638,35.16086,Azilane,2.3
+Sommet,sans nom,2060.0,-5.14341,35.12263,Majjo,4.14
+Sommet,Jebel el-Kelaâ,1616.0,-5.25008,35.18809,Aïn Tissimlane,1.47
+Col,sans nom,1440.0,-5.24591,35.18846,Aïn Tissimlane,1.16
+Sommet,sans nom,,-5.11524,35.07699,Cherafate,1.35
+Sommet,sans nom,,-5.09919,35.07927,Iordane,1.25
+Sommet,sans nom,,-5.23892,35.16825,Aïn Tissimlane,1.65
+Sommet,sans nom,,-5.0796,35.09737,Tiouertiouane,1.03
+Sommet,sans nom,,-5.24965,35.17253,Aïn Tissimlane,1.74
+Sommet,sans nom,,-4.91448,35.01702,Sidi bou Menjel,1.61
+Sommet,sans nom,,-5.24969,35.16717,Aïn Tissimlane,2.18
+Sommet,Monte Magán,,-5.0421,35.39468,Ihessanène,1.63
