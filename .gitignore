@@ -1,0 +1,12 @@
+# Clés et secrets
+js/config.js
+.env
+
+# Base de données locale (comptes, besoins, interventions)
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Dépendances
+node_modules/
+__pycache__/

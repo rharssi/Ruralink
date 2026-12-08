@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RURALINK Indice Douars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@500;700&display=swap">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <button class="menubtn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  <div class="brand"><img alt="Logo RURALINK" src="assets/logo.jpg"><b>RURALINK</b></div>
+  <span class="curtab" id="cur-tab"></span>
+  <div class="top-r">
+    <button class="iconbtn" id="theme" aria-label="Changer le thème">Thème</button>
+    <div class="lang notranslate" id="lang" role="group" aria-label="Langue"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="ar" aria-pressed="false">العربية</button></div>
+  </div>
+</div></div>
+
+<div class="drawer-ov" id="drawer-ov" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert>
+  <div class="dr-head"><div class="brand"><img alt="" src="assets/logo.jpg"><b>RURALINK</b></div><button class="dr-close" id="menu-close" type="button" aria-label="Fermer le menu">×</button></div>
+  <nav role="tablist" aria-label="Sections" aria-orientation="vertical">
+    <span class="dr-grp">Explorer</span>
+    <button role="tab" data-tab="carte">Carte</button>
+    <button role="tab" data-tab="tableau">Tableau</button>
+    <button role="tab" data-tab="communes">Communes</button>
+    <button role="tab" data-tab="pluie">Pluie et alertes <span class="dr-lock dr-alerte" id="dr-pluie" hidden>0</span></button>
+    <button role="tab" data-tab="comprendre">Comprendre l'indice</button>
+    <span class="dr-grp">Agir</span>
+    <button role="tab" data-tab="aider">Que donner ?</button>
+    <button role="tab" data-tab="besoin">Besoin d'aide</button>
+    <button role="tab" data-tab="interventions">Interventions <span class="dr-lock" id="dr-lock">espace aidants</span></button>
+  </nav>
+  <span class="dr-grp">Aide</span>
+  <button type="button" class="dr-ai" id="rl-chat-top" aria-label="Ouvrir l'assistant IA">Assistant IA <span aria-hidden="true">✦</span></button>
+  <div class="dr-user" id="dr-user"></div>
+</aside>
+
+<main class="wrap" id="app"><div class="empty">Chargement des données…</div></main>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Fiche du douar"><div class="dlg" id="dlg"></div></div>
+
+<script src="js/serveur.js"></script>
+<script src="data/data.js"></script>
+<script src="data/communes_indicateurs.js"></script>
+<script src="data/risque_pluie.js"></script>
+<!-- Clé Google Maps : dans js/config.js (hors Git), jamais dans le HTML. Fichier facultatif. -->
+<script src="js/config.js" onerror="window.RL_CONFIG=window.RL_CONFIG||{}"></script>
+<!-- Leaflet (fond de carte de l'onglet Carte), inclus dans le projet : pas besoin d'Internet pour la bibliothèque -->
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gemini-direct.js"></script>
+<script src="js/chatbot.js"></script>
+<div id="gt"></div>
+<script src="js/langue.js"></script>
+</body>
+</html>
