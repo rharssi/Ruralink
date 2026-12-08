@@ -1,8 +1,0 @@
-ARCHIVE — éléments NON utilisés par le site (gardés pour mémoire, supprimables sans risque)
-
-  postgres/          Ancienne version PostgreSQL (entrepôt de données) : scripts 00 à 16, setup-db.js.
-                     Remplacée par SQLite (database/schema.sql + server/db.js). Voir postgres/LISEZMOI.txt.
-  chatbot-react/     Composants React/Next.js de l'assistant IA (pour un autre projet).
-  anciens-fichiers/  Ancien widget du chatbot et ancien README du serveur.
-
-Les scripts pipeline/charger_csv_dwh.py et pipeline/source_dwh.py ne servent qu'avec l'ancien entrepôt PostgreSQL.
