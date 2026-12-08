@@ -1,0 +1,14 @@
+mois,temperature_moyenne_c,temperature_minimale_c,temperature_maximale_c,precipitation_mm,humidite_pourcent,jours_de_pluie,heures_soleil_jour,localisation,source
+Janvier,8.2,4.6,12.6,94,82,7,5.0,Chefchaouen (province),climate-data.org
+Février,8.6,4.8,13.3,92,80,7,6.0,Chefchaouen (province),climate-data.org
+Mars,10.8,6.6,15.8,105,76,7,7.0,Chefchaouen (province),climate-data.org
+Avril,12.7,8.2,17.8,97,75,8,7.0,Chefchaouen (province),climate-data.org
+Mai,16.0,11.1,21.3,68,70,7,9.0,Chefchaouen (province),climate-data.org
+Juin,20.5,14.9,26.5,17,63,2,11.0,Chefchaouen (province),climate-data.org
+Juillet,24.1,18.0,30.5,3,55,1,12.0,Chefchaouen (province),climate-data.org
+Août,24.4,18.8,30.8,10,56,2,11.0,Chefchaouen (province),climate-data.org
+Septembre,20.4,16.0,25.9,48,68,5,9.0,Chefchaouen (province),climate-data.org
+Octobre,16.9,13.0,21.8,110,75,7,7.0,Chefchaouen (province),climate-data.org
+Novembre,11.6,8.3,15.8,117,79,7,6.0,Chefchaouen (province),climate-data.org
+Décembre,9.3,6.0,13.6,117,82,8,5.0,Chefchaouen (province),climate-data.org
+Année,15.3,11.0,19.7,878,71,68,8.1,Chefchaouen (province),climate-data.org

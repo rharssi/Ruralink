@@ -1,0 +1,16 @@
+numero,nom_de_la_source,url,type_de_donnees,date_de_consultation,remarques
+1,randonnee.ma - Blog nature Chefchaouen,https://randonnee.ma/fr/blog-chefchaouen-nature.html,"Cascades, sites naturels, sentiers",2026-11-14,Recensement exhaustif des cascades autour de Chefchaouen
+2,akchour-waterfalls.com,https://akchour-waterfalls.com/fr,"Cascades d'Akchour, accès, infos pratiques",2026-11-14,Site officiel de promotion du site d'Akchour
+3,World of Waterfalls - Source Ras El Ma,https://www.world-of-waterfalls.com/waterfalls/africa-source-ras-el-maa,"Source Ras El Ma, description et photos",2026-11-14,Référence internationale des cascades
+4,AllTrails - Parc National Talassemtane,https://www.alltrails.com/fr/parcs/morocco/tangier-tetouan/talassemtane-national-park,Itinéraires de randonnée le long des rivières et lacs,2026-11-14,Recensement des sentiers avec rivières du Parc
+5,Hespress - Barrages région TTA,https://fr.hespress.com/459093-recentes-pluies-5-barrages-pleins-a-100-dans-la-region-tta.html,Taux de remplissage des barrages (janv. 2026),2026-11-14,Article de presse avec chiffres officiels ABHL
+6,Infomediaire - Bassin Loukkos,https://www.infomediaire.net/bassin-loukkos-5-barrages-100-remplissage,Liste complète des barrages du bassin Loukkos,2026-11-14,Détail des 5 barrages à 100% (janv. 2026)
+7,MoroccoHelp Weather - Barrage Nakhla,https://weather.moroccohelp.com/barrages/nakhla,Suivi en temps réel du barrage Nakhla,2026-11-14,"Capacité, hauteur, taux de remplissage"
+8,Wikipedia - Oued Laou,https://fr.wikipedia.org/wiki/Oued_Laou,Description de l'Oued Laou,2026-11-14,Localisation et contexte historique
+9,LatLong.net - Chefchaouen,https://www.latlong.net/place/chefchaouen-morocco-32748.html,Coordonnées GPS de Chefchaouen,2026-11-14,Référence pour le géoréférencement
+10,HDX - HOT-OSM Waterways Morocco,https://data.humdata.org/dataset/hotosm_mar_waterways,Shapefile GeoJSON des cours d'eau du Maroc,2026-11-14,"Source ouverte OpenStreetMap (34,6 Mo) - filtrage par adm1_pcode MA010 possible"
+11,Geofabrik - OpenStreetMap Morocco,https://download.geofabrik.de/africa/morocco.html,"Extract OSM complet Maroc (PBF, Shapefile)",2026-11-14,Données brutes pour filtrer par province
+12,National Parks - Talassemtane,https://national-parks.org/afghanistan/talassemtane-national-park,Description officielle du Parc National,2026-11-14,Superficie et statut
+13,TripAdvisor - Talassemtane National Park,https://www.tripadvisor.com/Attraction_Review-g304013-d1751669-Reviews-Talassemtane_National_Park-Chefchaouen_Tanger_Tetouan_Al_Hoceima.html,Avis touristiques et photos du Parc,2026-11-14,Affluence et description visiteurs
+14,Lelepant-voyageur - Akchour,https://www.lelephant-voyageur.com/maroc/guide-visiter-akchour-cascades,Guide détaillé Akchour et Pont de Dieu,2026-11-14,"Accès, durée, descriptions"
+15,Wide Angle Adventure - Route Chefchaouen-Oued Laou,https://wideangleadventure.com/2013/05/03/loop-drive-from-chefchaouen-to-the-med-morocco/,Canyon de Laou et route côtière,2026-11-14,Description du canyon de Laou

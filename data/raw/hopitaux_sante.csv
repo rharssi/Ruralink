@@ -1,0 +1,15 @@
+osm_id,nom,nom_ar,type,statut,lon,lat,commune,source_verification,doublon_possible
+node/3105612829,Centre de santé Bab El Ain,,centre de santé / clinique,confirmé OSM,-5.2654636,35.167467,,,
+node/3153555148,Croissant Rouge الهلال الأحمر,,centre de santé / clinique,confirmé OSM,-5.2717462,35.1688177,,,
+node/3168405186,Centre de santé Al Haouta,,centre de santé / clinique,confirmé OSM,-5.2627321,35.1691664,,,
+node/3195514325,Hôpital Mohammed V,,hôpital,confirmé OSM,-5.2703159,35.1690506,,,way/297605167 ; way/305583432
+node/3770569363,Dr Amina Bissoufa,,cabinet médical,confirmé OSM,-5.2647816,35.1663187,,,
+node/3770569367,Dr Faouzi Cherradi,,cabinet médical,confirmé OSM,-5.2651097,35.1666113,,,
+node/3773518937,Dr Khaddidi Abdelmjid,,cabinet médical,confirmé OSM,-5.2689217,35.1678333,,,
+node/3795380378,Dr Karim Akaaboune,,cabinet médical,confirmé OSM,-5.2689025,35.1704728,,,
+node/3834127864,Centre de santé Ain el Haouzi,,centre de santé / clinique,confirmé OSM,-5.2795286,35.1791344,,,
+node/3834218455,Centre de santé Dhar Ben Ayed,,centre de santé / clinique,confirmé OSM,-5.2757137,35.1545119,,,
+way/297605167,Hôpital Mohamed V,,hôpital,confirmé OSM,-5.2708994,35.1686501,,,node/3195514325 ; way/305583432
+way/305583432,Hopital Mohamed V,,hôpital,confirmé OSM,-5.2712294,35.1684934,,,node/3195514325 ; way/297605167
+way/380117212,Hôpital psychiatrique,,hôpital psychiatrique,confirmé OSM,-5.285553,35.1750779,,,
+relation/4075323,Centre provincial spécialisé de psychiatrie,,hôpital psychiatrique,confirmé OSM,-5.2634057,35.1689918,,,

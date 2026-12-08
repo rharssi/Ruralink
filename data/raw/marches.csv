@@ -1,0 +1,9 @@
+osm_id,nom,type,statut,lon,lat,commune,source_verification
+way/305571703,,marché urbain Chefchaouen (point 1/4),confirmé OSM,-5.2664087,35.1681312,,
+way/719060178,,marché urbain Chefchaouen (point 2/4),confirmé OSM,-5.2681064,35.1650312,,
+node/3178727306,Moulay Abderrahman Cherif,marché urbain Chefchaouen (point 3/4),confirmé OSM,-5.2655461,35.1661008,,
+node/3836100642,,marché urbain Chefchaouen (point 4/4),confirmé OSM,-5.2680829,35.1648728,,
+way/404413141,,souk rural à identifier,confirmé OSM (sans nom),-4.6654253,35.2027629,,
+node/1016164256,Souk al Had,souk hebdomadaire probable,candidat (nom de lieu + gare routière voisine),-5.4051123,35.029279,,
+node/3805599787,Souk el Had,souk hebdomadaire probable,candidat (nom de lieu),-5.0008989,35.259563,,
+node/14140912185,سوق الأحد,souk hebdomadaire probable,candidat (nom de lieu),-5.3870876,35.0620013,,

@@ -1,0 +1,32 @@
+type,nom,surface_m2,surface_ha,longitude,latitude,douar_le_plus_proche,distance_km,identifiant_osm
+Lac / retenue,sans nom,4461.0,0.4461,-5.17685,35.23893,Oued Farda,0.12,way/1283801080
+Lac / retenue,sans nom,119.0,0.0119,-5.13842,35.21841,Taourarte,1.73,way/482054479
+Cours d'eau large (polygone),sans nom,599836.0,59.9836,-5.09256,35.42907,Berga,2.61,way/601857356
+Cours d'eau large (polygone),sans nom,61250.0,6.125,-5.09642,35.43127,Berga,2.89,way/601857401
+Cours d'eau large (polygone),sans nom,33477.0,3.3477,-5.31201,35.20026,Sidi Amar el Hadi,1.88,way/705510629
+Cours d'eau large (polygone),sans nom,17222.0,1.7222,-5.30987,35.18847,Beni Saïder,1.79,way/705517451
+Canal,sans nom,7355.0,0.7355,-4.66661,35.20445,El Jebha,0.15,way/1236125265
+Plan d'eau (type non précisé),sans nom,8694.0,0.8694,-5.44218,35.12832,Tiarta,1.19,way/666931279
+Plan d'eau (type non précisé),sans nom,6739.0,0.6739,-5.01693,35.02743,—,1.83,way/248702493
+Plan d'eau (type non précisé),sans nom,3610.0,0.361,-5.43859,35.12837,Tiarta,1.33,way/666931278
+Plan d'eau (type non précisé),sans nom,2274.0,0.2274,-5.44073,35.12616,Tiarta,1.46,way/666931280
+Plan d'eau (type non précisé),sans nom,626.0,0.0626,-5.34689,35.12464,Aoudal,0.58,way/400096583
+Plan d'eau (type non précisé),sans nom,367.0,0.0367,-5.34628,35.12629,Aoudal,0.39,way/400096582
+Source,sans nom,,,-5.18173,35.21275,—,1.61,node/1659330832
+Source,Douar icheddadane,,,-5.05397,35.05471,—,0.32,node/5740823322
+Source,sans nom,,,-4.98372,35.03291,—,1.18,node/8832173317
+Source,sans nom,,,-5.18984,35.24457,Akchour,0.76,node/11300954885
+Source,sans nom,,,-5.222,35.16404,Aïn Tissimlane,2.41,node/11517008179
+Source,sans nom,,,-5.25027,35.17962,Aïn Tissimlane,1.41,node/13694964595
+Source,sans nom,,,-5.25608,35.17142,Aïn el Haoussi,1.98,node/13696510486
+Bassin,sans nom,734.0,0.0734,-5.26497,35.17347,Aïn el Haoussi,1.16,way/305539559
+Bassin,sans nom,112.0,0.0112,-5.27095,35.16969,Aïn el Haoussi,1.08,way/305726005
+Bassin,sans nom,93.0,0.0093,-5.26463,35.17228,Aïn el Haoussi,1.25,way/305539574
+Bassin,sans nom,54.0,0.0054,-5.27028,35.17476,Aïn el Haoussi,0.67,way/305539580
+Bassin,sans nom,53.0,0.0053,-5.2768,35.17431,Aïn el Haoussi,0.46,way/305539582
+Bassin,sans nom,31.0,0.0031,-5.27646,35.17552,Aïn el Haoussi,0.32,way/305539569
+Bassin,sans nom,26.0,0.0026,-5.2818,35.17696,Aïn el Haoussi,0.54,way/305539567
+Bassin,sans nom,21.0,0.0021,-5.26177,35.16856,Aïn el Haoussi,1.71,way/379559199
+Bassin,sans nom,9.0,0.0009,-5.26339,35.16398,Aïn el Haoussi,1.98,way/305539572
+Bassin,sans nom,5.0,0.0005,-5.26468,35.17221,Aïn el Haoussi,1.25,way/305539560
+Bassin,sans nom,5.0,0.0005,-5.28391,35.1769,Aïn el Haoussi,0.72,way/305539575

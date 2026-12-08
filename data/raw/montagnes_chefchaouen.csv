@@ -1,0 +1,14 @@
+type,nom,nom_espagnol,altitude_m,source_de_l_altitude,identifiant_osm,longitude,latitude,douar_le_plus_proche,distance_a_ce_douar_km
+Sommet,Jebel Lakraa,non renseigné,2159.0,non renseigné,node/9294552456,-5.1468478,35.132219,Imesseritène,3.65
+Sommet,Jebel Tisouka,non renseigné,2118.0,non renseigné,node/9294589419,-5.2163811,35.1608599,Azilane أزيلان,2.3
+Sommet,non renseigné,non renseigné,2060.0,non renseigné,node/9294545856,-5.143411,35.1226278,Majjo ماكو,4.14
+Sommet,Jebel el-Kelaâ,non renseigné,1616.0,non renseigné,node/2435071227,-5.2500807,35.1880909,Aïn Tissimlane تلاسمطان,1.47
+Col,non renseigné,non renseigné,1440.0,survey,node/2435070889,-5.2459071,35.1884571,Aïn Tissimlane تلاسمطان,1.16
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054820,-5.115238,35.0769895,Cherafate الشرافات,1.35
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054822,-5.0991876,35.0792723,Iordane,1.25
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054823,-5.23892,35.1682532,Aïn Tissimlane تلاسمطان,1.65
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054824,-5.0795968,35.0973747,Tiouertiouane تورطيين,1.03
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054825,-5.2496488,35.1725331,Aïn Tissimlane تلاسمطان,1.74
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054826,-4.91448,35.0170158,Sidi bou Menjel,1.61
+Sommet,non renseigné,non renseigné,,non renseigné,node/3195054829,-5.2496917,35.1671657,Aïn Tissimlane تلاسمطان,2.18
+Sommet,non renseigné,Monte Magán,,non renseigné,node/13599611340,-5.0421024,35.3946826,Ihessanène إحسانن,1.63
