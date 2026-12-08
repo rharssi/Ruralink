@@ -1,0 +1,9 @@
+Archive de l'ancienne version PostgreSQL (entrepôt de données).
+Le site n'en a plus besoin : il utilise SQLite (database/schema.sql, server/db.js), sans aucune installation.
+
+Ces fichiers sont conservés au cas où vous voudriez reconstruire un entrepôt PostgreSQL :
+  00_init.sql ... 16_comptes_beneficiaires.sql   scripts à exécuter dans l'ordre
+  setup-db.js                                    ancien script de création de la base
+  postgis-1.0.4-py3-none-any.whl                 paquet Python lié à l'ancien chargement
+Les scripts pipeline/charger_csv_dwh.py et pipeline/source_dwh.py (option --source dwh de build_data.py)
+travaillent avec cette base PostgreSQL ; ils sont facultatifs.
